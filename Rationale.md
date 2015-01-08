@@ -13,6 +13,7 @@
 
 ## Advantages ##
 * GitHub tools are easy to use
+* GitHub does [something similar](https://github.com/blog/1939-how-github-uses-github-to-document-github)
 
 ## Drawbacks ##
 * Social: there is on-going effort to use a public sharepoint

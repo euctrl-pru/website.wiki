@@ -1,3 +1,7 @@
+## In principle ##
+It would be best to practice "[A successfull Git brancing model][branchmodel]"
+
+## (Basic) Step by step ##
 * clone this repo (and the submodule [pointing to the repo for the generated site])
 
    ```bash
@@ -21,3 +25,5 @@
    $ git commit add _site _config.yml <whatever else>
    ```
 * check http://euctrl-pru.github.io (after some 10 minutes or so)
+
+[branchmodel]: http://nvie.com/posts/a-successful-git-branching-model/ "A successful Git branching model"

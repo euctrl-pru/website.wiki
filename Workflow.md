@@ -1,0 +1,23 @@
+* clone this repo (and the submodule [pointing to the repo for the generated site])
+
+   ```bash
+   $ git clone --recursive <repo>
+   ```
+* (change `url` in `_config.yml` to point to `localhost`)
+* add/update a page/post, see [Posting/Editing][editsite]
+* test it locally via `jekyll build` and `jekyll serve`
+* publish `_site`:
+
+   ```bash
+   $ cd _site
+   $ git add . # add all that has been generated
+   $ git commit -m "rebuilding site `date`"
+   $ git push origin HEAD:master
+   ```
+* (change `url` in `_config.yml` to point to `euctrl-pru.github.io`)
+* commit and push your changes in this repo (the source repo for the generated web site)
+
+   ```bash
+   $ git commit add _site _config.yml <whatever else>
+   ```
+* check http://euctrl-pru.github.io (after some 10 minutes or so)

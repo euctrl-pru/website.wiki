@@ -10,7 +10,7 @@ It would be best to practice "[A successfull Git brancing model][branchmodel]"
 * (change `url` in `_config.yml` to point to `localhost`)
 * add/update a page/post, see [Posting/Editing][editsite]
 * test it locally via `jekyll build` and `jekyll serve`
-* publish `_site`:
+* publish `_site` (the repo for the generated web site):
 
    ```bash
    $ cd _site
@@ -19,11 +19,14 @@ It would be best to practice "[A successfull Git brancing model][branchmodel]"
    $ git push origin HEAD:master
    ```
 * (change `url` in `_config.yml` to point to `euctrl-pru.github.io`)
-* commit and push your changes in this repo (the source repo for the generated web site)
-
+* commit and push your changes in repo `website` (the source repo for the generated web site)
    ```bash
-   $ git commit add _site _config.yml <whatever else>
+   # cd .. if you are still in _site ;-)
+   $ git add _site _config.yml <whatever else>
+   $ git commit -m "updated _site with newest bells and whistles; ..."
+   $ git push
    ```
+
 * check http://euctrl-pru.github.io (after some 10 minutes or so)
 
 [branchmodel]: http://nvie.com/posts/a-successful-git-branching-model/ "A successful Git branching model"

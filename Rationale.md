@@ -12,6 +12,7 @@
 1. github is reliable enough for our needs
 
 ## Advantages ##
+* Git is very flexible, see this [tutorial](http://gitolite.com/gcs.html).
 * GitHub tools are easy to use
 * GitHub does [something similar](https://github.com/blog/1939-how-github-uses-github-to-document-github)
 

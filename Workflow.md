@@ -1,5 +1,7 @@
 ## In principle ##
-It would be best to practice "[A successfull Git brancing model][branchmodel]"
+It would be best to practice [GitHub flow][githubflow] (also [here][githubflowblog]): it is *simple* and it is *working* in real life.
+
+For more complicated productions, release like, a possibility could be "[A successfull Git brancing model][branchmodel]"...
 
 ## (Basic) Step by step ##
 * clone this repo (and the submodule [pointing to the repo for the generated site])
@@ -29,4 +31,6 @@ It would be best to practice "[A successfull Git brancing model][branchmodel]"
 
 * check http://euctrl-pru.github.io (after some 10 minutes or so)
 
+[githubflow]: https://guides.github.com/introduction/flow/ "Understanding the GitHub Flow"
+[githubflowblog]: http://scottchacon.com/2011/08/31/github-flow.html "GitHub flow (blog)"
 [branchmodel]: http://nvie.com/posts/a-successful-git-branching-model/ "A successful Git branching model"

@@ -12,7 +12,7 @@ For more complicated productions, release like, a possibility could be "[A succe
 * (change `url` in `_config.yml` to point to `localhost`)
 * add/update a page/post, see [Posting/Editing][editsite]
 * test it locally via `jekyll build` and `jekyll serve`
-* (**BEFORE PUBLISHING**: change `url` in `_config.yml` to point to `euctrl-pru.github.io`)
+* (**BEFORE PUBLISHING**: change `url` in `_config.yml` to point to `euctrl-pru.github.io` and regenerate the site via `jekyll build`)
 * publish `_site` (the repo for the generated web site):
 
    ```bash
@@ -21,7 +21,7 @@ For more complicated productions, release like, a possibility could be "[A succe
    $ git commit -m "rebuilding site `date`"
    $ git push origin HEAD:master
    ```
-* (change `url` in `_config.yml` to point to `euctrl-pru.github.io`)
+
 * commit and push your changes in repo `website` (the source repo for the generated web site)
    ```bash
    # cd .. if you are still in _site ;-)

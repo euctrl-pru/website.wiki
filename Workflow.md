@@ -12,6 +12,7 @@ For more complicated productions, release like, a possibility could be "[A succe
 * (change `url` in `_config.yml` to point to `localhost`)
 * add/update a page/post, see [Posting/Editing][editsite]
 * test it locally via `jekyll build` and `jekyll serve`
+* (**BEFORE PUBLISHING**: change `url` in `_config.yml` to point to `euctrl-pru.github.io`)
 * publish `_site` (the repo for the generated web site):
 
    ```bash

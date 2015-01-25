@@ -11,6 +11,10 @@ For more complicated productions, release like, a possibility could be "[A succe
    ```
 * (change `url` in `_config.yml` to point to `localhost`)
 * add/update a page/post, see [Posting/Editing][editsite]
+* if you need need to edit the `reference.md` do it via `generate_reference.sh`, and then
+  ```bash
+  $ source ./generate_reference.sh > references.md
+  ```
 * test it locally via `jekyll build` and `jekyll serve`
 * (**BEFORE PUBLISHING**: change `url` in `_config.yml` to point to `euctrl-pru.github.io` and regenerate the site via `jekyll build`)
 * publish `_site` (the repo for the generated web site):

@@ -5,7 +5,6 @@ For more complicated productions, release like, a possibility could be "[A succe
 
 ## (Basic) Step by step ##
 * clone this repo (and the submodule [pointing to the repo for the generated site])
-
    ```bash
    $ git clone --recursive <repo>
    ```

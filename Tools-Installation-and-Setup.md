@@ -18,7 +18,9 @@ Set you proxy environment variables, `http_proxy` and `https_proxy`, up once and
 1. if `http_proxy` or `https_proxy` does not yet exist, create it, i.e. press `New` button
 1. set each of the `http_proxy` and `https_proxy` variables value to
 
+   ```txt
      https://user:password@pac.eurocontrol.int:9512
+   ```
 
    of course use as `id` you PC account id (without the Domain [i.e. `SKY`]), and as `password` you PC account password
 

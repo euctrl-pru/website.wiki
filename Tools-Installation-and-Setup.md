@@ -12,17 +12,7 @@ You need
 * [Jekyll](http://jekyllrb.com/)
 
 ### Prerequisites
-Set you proxy environment variables, `http_proxy` and `https_proxy`, up once and for all (well, until you will have to change your PC password):
-
-1. find the panel where to [edit the environment variable](https://github.com/euctrl-pru/dotfiles/wiki/PATH-setup#findeditenv)
-1. if `http_proxy` or `https_proxy` does not yet exist, create it, i.e. press `New` button
-1. set each of the `http_proxy` and `https_proxy` variables value to
-
-   ```txt
-     https://user:password@pac.eurocontrol.int:9512
-   ```
-
-   of course use as `id` you PC account id (without the Domain [i.e. `SKY`]), and as `password` you PC account password
+[set you proxy environment variables](https://github.com/euctrl-pru/dotfiles/wiki/HTTP_PROXY-Setup), if not yet done.
 
 ### Jekyll on Windows
 The steps that follow are a subset of the instructions from [Julian Thilo](http://jekyll-windows.juthilo.com/) for installing Jekyll on Windows.
@@ -89,4 +79,3 @@ Choose the most recent release with a windows installer from the [download page]
 
 ## Development ##
 We clone `website` and work there (see [Workflow](wiki/Workflow)). When happy we save the result in `euctrl-pru.github.io`.
-

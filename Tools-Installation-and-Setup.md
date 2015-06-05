@@ -1,5 +1,6 @@
 ## Organization of the repositories ##
 We have two repositories:
+
 1. `website`: where the ([Jekyll](http://jekyllrb.com/)) sorces reside
 2. `euctrl-pru.github.io`: where the statically generated site is version controlled and served by [GitHub](http://github.com) (see [GitHub Pages](https://pages.github.com/))
 

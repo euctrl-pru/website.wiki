@@ -65,3 +65,6 @@ Choose the most recent release with a windows installer from the [download page]
 
 ## Development ##
 We clone `website` and work there (see [Workflow](wiki/Workflow)). When happy we save the result in `euctrl-pru.github.io`.
+
+## Optional tools
+For working from the command line, see [hub](https://hub.github.com/) and [relevant binaries](https://github.com/github/hub/releases)

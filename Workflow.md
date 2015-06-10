@@ -1,7 +1,14 @@
 ## In principle ##
-It would be best to practice [GitHub flow][githubflow] (also [here][githubflowblog]): it is *simple* and it is *working* in real life.
+To start I would use a [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow): it is *simple* and it is *working* in real life.
 
-For more complicated productions, release like, a possibility could be "[A successfull Git brancing model][branchmodel]"...
+For more complicated productions, release-like, we could adopt [GitFlow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) (see also "[A successfull Git brancing model][branchmodel]"...or [Intro to GitHub Flow](https://guides.github.com/introduction/flow/) and [this blog](http://scottchacon.com/2011/08/31/github-flow.html))
+
+## Organization of the repositories ##
+We have two repositories:
+
+1. `website`: where the ([Jekyll](http://jekyllrb.com/)) sorces reside
+2. `euctrl-pru.github.io`: where the statically generated site is version controlled and served by [GitHub](http://github.com) (see [GitHub Pages](https://pages.github.com/))
+
 
 ## (Basic) Step by step ##
 * clone this repo (and the submodule [pointing to the repo for the generated site])

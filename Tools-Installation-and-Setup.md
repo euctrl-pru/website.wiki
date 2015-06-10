@@ -1,8 +1,8 @@
 ## Installation of development environment ##
 You need
-* [git](http://git-scm.com/)
-* [pandoc](http://johnmacfarlane.net/pandoc/)
-* [Jekyll](http://jekyllrb.com/)
+* [git](http://git-scm.com/) ([Git for Windows](https://msysgit.github.io/) if that is your working environment ... then also [GitHub for Windows](https://windows.github.com/) [ask IT Help desk, you need admin rights])
+* [pandoc](http://johnmacfarlane.net/pandoc/), see instructions below.
+* [Jekyll](http://jekyllrb.com/), see instructions below.
 
 ### Prerequisites
 [set you proxy environment variables](https://github.com/euctrl-pru/dotfiles/wiki/HTTP_PROXY-Setup), if not yet done.
@@ -20,14 +20,6 @@ The steps that follow are a subset of the instructions from [Julian Thilo](http:
    ~> gem install wdm
    ```
 
-1. Install [Git for Windows](https://msysgit.github.io/) preferably under `C:\opt\Git`
-1. open a fresh new terminal
-1. go to the folder where you will work on the website, i.e. `C:\opt\msys64\home\id\git` (`git` is the folder where I clone all my repos; make your own choices)
-
-   ```shell
-   ~> cd C:\opt\msys64\home\spi\git
-   ```
-
 ### Pandoc on Windows
 Choose the most recent release with a windows installer from the [download page](https://github.com/jgm/pandoc/releases), i.e. `v1.14.0.1` and install it.
 
@@ -36,7 +28,7 @@ Choose the most recent release with a windows installer from the [download page]
 * First clone the repo (somewhere in your HOME dir)
 
    ```shell
-   ~> cd C:\opt\msys64\home\spi\git
+   ~> cd C:\myrepos
    ~> git clone --recursive https://github.com/euctrl-pru/website.git
    ```
 
@@ -65,7 +57,8 @@ Choose the most recent release with a windows installer from the [download page]
 * build and serve the site
 
    ```shell
-   ~> jekyll serve
+   ~> bundle jekyll build
+   ~> bundle jekyll serve
    ```
 
 * point your browser to [http://localhost:4000](http://localhost:4000)

@@ -57,8 +57,8 @@ Choose the most recent release with a windows installer from the [download page]
 * build and serve the site
 
    ```shell
-   ~> bundle jekyll build
-   ~> bundle jekyll serve
+   ~> bundle exec jekyll build
+   ~> bundle exec jekyll serve
    ```
 
 * point your browser to [http://localhost:4000](http://localhost:4000)

@@ -25,33 +25,13 @@ Choose the most recent release with a windows installer from the [download page]
 
 
 ### Test the Installation
-* First clone the repo (somewhere in your HOME dir)
-
-   ```shell
-   ~> cd C:\myrepos
-   ~> git clone --recursive https://github.com/euctrl-pru/website.git
-   ```
+* See [[Workflow Initialization]]
 
 * install the required gems
+
    ```shell
    ~> cd website
    ~> bundler install
-   ```
-
-* config the site url to `localhost` in `_config.yml`
-   
-   Change from
-   
-   ```yml
-   url: "https://euctrl-pru.github.io" # the base hostname & protocol for your site
-   # url: http://localhost:4000
-   ```
-
-   to
-
-   ```yml
-   # url: "https://euctrl-pru.github.io" # the base hostname & protocol for your site
-   url: http://localhost:4000
    ```
 
 * build and serve the site
@@ -64,7 +44,7 @@ Choose the most recent release with a windows installer from the [download page]
 * point your browser to [http://localhost:4000](http://localhost:4000)
 
 ## Development ##
-We clone `website` and work there (see [Workflow](wiki/Workflow)). When happy we save the result in `euctrl-pru.github.io`.
+We clone `website` and work there (see [[Contributor Workflow]]). When happy we save the result in `euctrl-pru.github.io`.
 
 ## Optional tools
 For working from the command line, see [hub](https://hub.github.com/) and [relevant binaries](https://github.com/github/hub/releases)

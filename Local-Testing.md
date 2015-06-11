@@ -1,4 +1,4 @@
-Pull Request euctrl-pru/website#10, make it possible to easily test locally:
+Within your branch:
 
 ```shell
 (my-feature-branch) $ bundle exec jekyll build --config _config.yml,_config_dev.yml

@@ -4,7 +4,7 @@ You have already cloned the repo and created the feature brach, see [[Workflow I
 # Steps
 ## Development
 1. implement your feature, one step at a time, one small digestible chunk at a time.
-1. test locally, i.e. generate the site and see that your feature is ok (and the rest has not been broken!)
+1. [[test locally|Local Testing]], i.e. generate the site and see that your feature is ok (and the rest has not been broken!)
 1. commit the changes with a [meaningful message](http://stackoverflow.com/a/43631/963575).
 
    **Please** do not commit `Gemfile`,`Gemfile.lock`,`_site/`

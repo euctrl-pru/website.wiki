@@ -1,6 +1,12 @@
 # Precondition
 You have already cloned the repo and created the feature brach, see [[Workflow Initialization|Workflow Initialization]].
 
+Create a feature branch:
+
+```shell
+(master) $ git checkout -b es-my-nice-name-for-a-feature
+```
+
 # Steps
 ## Development
 1. implement your feature, one step at a time, one small digestible chunk at a time.

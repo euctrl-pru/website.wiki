@@ -47,5 +47,6 @@ You now either think things are tidy and ok and/or would like to share what you 
    (in branch) $ git checkout master
    (master) $ git pull
    (master) $ git pull origin es-my-nicely-meaningfully-named-feature-branch
+   (master) $ # ... git add + commit
    (master) $ git push
    ```

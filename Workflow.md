@@ -39,7 +39,7 @@ We have two repositories:
 
    ```bash
    # cd .. if you are still in _site ;-)
-   $ git add _site _config.yml <whatever else>
+   $ git add _site <plus whatever else you intentionally changed>
    $ git commit -m "updated _site with newest bells and whistles; ..."
    $ git push
    ```

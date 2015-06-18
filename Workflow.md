@@ -24,8 +24,8 @@ We have two repositories:
    $ source ./generate_reference.sh > references.md
    ```
 
-* [[test locally|Local Testing]] via `jekyll build` and `jekyll serve`
-* (**BEFORE PUBLISHING**: change `url` in `_config.yml` to point to `euctrl-pru.github.io` and regenerate the site via `jekyll build`)
+* [[test locally|Local Testing]]
+* (**BEFORE PUBLISHING**: regenerate the site via `bundle exec jekyll build`)
 * publish `_site` (the repo for the generated web site):
 
    ```bash

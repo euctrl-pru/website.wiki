@@ -1,7 +1,7 @@
 Within your branch:
 
 ```shell
-(my-feature-branch) $ bundle exec jekyll build --config _config.yml,_config_dev.yml
+(es-fix-it) $ bundle exec jekyll build --config _config.yml,_config_dev.yml
 ```
 
 The two config files are concatenated and the second one, `_config_dev.yml`, overwrites the `url:` and `baseurl:` properties from the first one, `_config.yml` so your site can be tested at <http://localhost:4000>.

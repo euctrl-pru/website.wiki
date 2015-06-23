@@ -1,21 +1,42 @@
 # Precondition
 You have already cloned the repo and created the feature brach, see [[Workflow Initialization|Workflow Initialization]].
 
-Create a feature branch:
+Create a feature branch (**convention**: prefix it with your initials, i.e. `es-`):
 
 ```shell
-(master) $ git checkout -b es-my-nice-name-for-a-feature
+(master) $ git checkout -b es-fix-it
+(es-fix-it) $
 ```
 
 # Steps
 ## Development
 1. implement your feature, one step at a time, one small digestible chunk at a time.
 1. [[test locally|Local Testing]], i.e. generate the site and see that your feature is ok (and the rest has not been broken!)
+
+   ```shell
+   (es-fix-it) $ jekyll build --config _config.yml,_config_dev.yml
+   ```
+
+The two config files are concatenated and the second one, `_config_dev.yml`, overwrites the `url:` and `baseurl:` properties from the first one, `_config.yml` so your site can be tested at <http://localhost:4000>.
+
 1. commit the changes with a [meaningful message](http://stackoverflow.com/a/43631/963575).
 
+   ```shell
+   (es-fix-it) $ git add this_file_that_i_changed.md
+   (es-fix-it) $ git commit -m "improved algorithm description of xyzzy"
+   ```
+
+   **Tip**: one chunk == one commit (once you have tested it).
+
    **Please** do not commit `Gemfile`,`Gemfile.lock`,`_site/`
+
 1. eventually go on with other little chunks
 1. finally commit
+
+   ```shell
+   (es-fix-it) $ git commit -m "implemented algorithm xyzzy and relevant docs"
+   ```
+
 
 ## Collaboration
 You now either think things are tidy and ok and/or would like to share what you have done and see how to get to a pull request.
@@ -23,30 +44,24 @@ You now either think things are tidy and ok and/or would like to share what you 
 1. push your work done till now to the central repo:
 
    ```bash
-   $ git push -u origin es-my-nicely-meaningfully-named-feature-branch
+   (es-fix-it) $ git push -u origin es-fix-it
    ```
 
-1. the other people working on the project now see your branch. And you can ask for feedback, ...
-1. You (and [some of] your teammates) are now happy and issue a pull request (via [hub](https://hub.github.com/) or via web interface):
+   Your feature branch `es-fix-it` is now centrally visible to all and not just sitting on your computer.
+
+1. create a pull request either via [the browser](https://help.github.com/articles/creating-a-pull-request/) or [hub](https://hub.github.com/)
 
    ```bash
-   $ hub pull-request -m 'described all data type and source: be the metadata help you!'
+   (es-fix-it) $ hub pull-request -m 'described all data type and source: be the metadata help you!'
    ```
+
+1. you could [ask for feedback/support](https://help.github.com/articles/using-pull-requests/#pull-request-discussion) or your teammates could [review your changes](https://help.github.com/articles/using-pull-requests/#reviewing-proposed-changes)
+
 1. a teammate suggests some changes
-1. you see his point and perform some more adjustments in your branch `es-my-nicely-meaningfully-named-feature-branch`
+1. you see his point and perform some more adjustments in your branch `es-fix-it`
 1. you `commit` them and `push` to the central repo (the `commit`s will stack up in the PR thread):
 
    ```bash
-   (in branch) $ git commit -m 'added range for INFLATION as suggested by @xyzzy'
-   (in branch) $ git push
-   ```
-
-1. your teammates are all happy, the integrator and testers flag it ok and the PR can be merged:
-
-   ```bash
-   (in branch) $ git checkout master
-   (master) $ git pull
-   (master) $ git pull origin es-my-nicely-meaningfully-named-feature-branch
-   (master) $ # ... git add + commit
-   (master) $ git push
+   (es-fix-it) $ git commit -m 'added range for INFLATION as suggested by @xyzzy'
+   (es-fix-it) $ git push
    ```

@@ -32,6 +32,11 @@ Download the latest official **portable** version (6.9.1-10 at the time of writi
 
 ### Test the Installation
 * See [[Workflow Initialization]]
+* in case you get the following error `Liquid Exception: incompatible character encodings: UTF-8 and IBM437` execute the following:
+
+   ```bash
+   $ /c/Windows/System32/chcp.com 65001
+   ```
 
 * install the required gems
 

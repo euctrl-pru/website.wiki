@@ -23,6 +23,12 @@ The steps that follow are a subset of the instructions from [Julian Thilo](http:
 ### Pandoc on Windows
 Choose the most recent release with a windows installer from the [download page](https://github.com/jgm/pandoc/releases), i.e. `v1.14.0.1` and install it.
 
+### ImageMagick
+Download the latest official **portable** version (6.9.1-10 at the time of writing this) under `C:\opt`:
+
+1. from the [download page](http://www.imagemagick.org/download/binaries/) pick the relevant zip file, [ImageMagick-6.9.1-10-portable-Q16-x64.zip](http://www.imagemagick.org/download/binaries/ImageMagick-6.9.1-10-portable-Q16-x64.zip), and unzip it at `C:\opt\ImageMagick-6.9.1-10-portable-Q16-x64`
+
+1. [update your PATH](https://github.com/euctrl-pru/dotfiles/wiki/PATH-setup) in order to append `C:\opt\ImageMagick-6.9.1-10-portable-Q16-x64` to it
 
 ### Test the Installation
 * See [[Workflow Initialization]]

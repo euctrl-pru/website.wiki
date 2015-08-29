@@ -1,5 +1,5 @@
 # Precondition
-You have already cloned the repo and created the feature brach, see [[Workflow Initialization|Workflow Initialization]].
+You have already cloned the repo and created the feature branch, see [[Workflow Initialization|Workflow Initialization]].
 
 Create a feature branch (**convention**: prefix it with your initials, i.e. `es-`):
 

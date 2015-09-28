@@ -1,6 +1,7 @@
 ## Installation of development environment ##
 You need
-* [git](http://git-scm.com/) ([Git for Windows](https://msysgit.github.io/) if that is your working environment ... then also [GitHub for Windows](https://windows.github.com/) [ask IT Help desk, you need admin rights])
+* [git](http://git-scm.com/) ([Git for Windows](https://msysgit.github.io/) if that is your working environment ... then also [GitHub for Windows](https://windows.github.com/) [ask IT Help desk, you need admin rights]).
+Take the portable version 64 bit.
 * [pandoc](http://johnmacfarlane.net/pandoc/), see instructions below.
 * [Jekyll](http://jekyllrb.com/), see instructions below.
 

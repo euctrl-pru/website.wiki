@@ -12,7 +12,9 @@ Take the portable version 64 bit.
 The steps that follow are a subset of the instructions from [Julian Thilo](http://jekyll-windows.juthilo.com/) for installing Jekyll on Windows.
 
 1. install [Ruby](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/#install-ruby) `v2.1.6` in `C:\opt\Ruby21-x64`)
-1. install the Ruby DevKit for Ruby 2.0 64 bits in `C:\opt\RubyDevKit\` as described [here](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/#install-the-ruby-devkit).
+
+1. install the Ruby DevKit for Ruby 2.0 64 bits in `C:\opt\RubyDevKit\` as described [here!!!!](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/#install-the-ruby-devkit)
+
 1. From a `PowerShell` or `cmd` terminal install `jekyll` and `bundler`:
 
    ```shell

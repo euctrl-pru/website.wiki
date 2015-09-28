@@ -1,11 +1,18 @@
 # Precondition
 You have already cloned the repo and created the feature branch, see [[Workflow Initialization|Workflow Initialization]].
 
-Create a feature branch (**convention**: prefix it with your initials, i.e. `es-`):
+Create a feature branch (**convention**: prefix it with your initials, i.e. `es-` [when not contributing to a release branch]):
 
 ```shell
 (master) $ git checkout -b es-fix-it
 (es-fix-it) $
+```
+
+or track and work on the release branch
+
+```shell
+(master) $ git checkout -b 201510-release
+(201510-release) $
 ```
 
 # Steps

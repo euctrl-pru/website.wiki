@@ -1,8 +1,8 @@
 ## Installation of development environment ##
-You need
-* [git](http://git-scm.com/) ([Git for Windows](https://msysgit.github.io/) if that is your working environment ... then also [GitHub for Windows](https://windows.github.com/) [ask IT Help desk, you need admin rights]).
-Take the portable version 64 bit.
+You need (instructions in the sections below)
+* [git](http://git-scm.com/) ([Git for Windows](https://msysgit.github.io/) if that is your working environment ...): Take the **64 bit portable** version.
 * [pandoc](http://johnmacfarlane.net/pandoc/), see instructions below.
+* [ImageMagick]()
 * [Jekyll](http://jekyllrb.com/), see instructions below.
 
 ### Prerequisites
@@ -26,12 +26,15 @@ The steps that follow are a subset of the instructions from [Julian Thilo](http:
 ### Pandoc on Windows
 Choose the most recent release with a windows installer from the [download page](https://github.com/jgm/pandoc/releases), i.e. `v1.14.0.1` and install it.
 
+
+
 ### ImageMagick
-Download the latest official **portable** version (6.9.1-10 at the time of writing this) under `C:\opt`:
 
-1. from the [download page](http://www.imagemagick.org/download/binaries/) pick the relevant zip file, [ImageMagick-6.9.1-10-portable-Q16-x64.zip](http://www.imagemagick.org/download/binaries/ImageMagick-6.9.1-10-portable-Q16-x64.zip), and unzip it at `C:\opt\ImageMagick-6.9.1-10-portable-Q16-x64`
+Download and install the latest official **portable** version (`6.9.2-4` at the time of this writing):
 
-1. [update your PATH](https://github.com/euctrl-pru/dotfiles/wiki/PATH-setup) in order to append `C:\opt\ImageMagick-6.9.1-10-portable-Q16-x64` to it
+1. from the [download page](http://www.imagemagick.org/script/binary-releases.php#windows) pick the most recent version zip file, `ImageMagick-<version>-<patch level>-portable-Q16-x64.zip` (<version> is something like `6.9.2` and <patch level> could be like `4`), and unzip it at `C:\opt\ImageMagick`
+
+1. [update your PATH](https://github.com/euctrl-pru/dotfiles/wiki/PATH-setup) in order to append `C:\opt\ImageMagick` to it
 
 ### Test the Installation
 * See [[Workflow Initialization]]

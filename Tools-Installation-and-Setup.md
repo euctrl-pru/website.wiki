@@ -68,14 +68,6 @@ The steps that follow are a subset of the instructions from [Julian Thilo](http:
 1. Extract it in `C:\opt\nodejs`
 1. Copy `C:\opt\nodejs\node_modules\npm\bin\node` in `C:\opt\nodejs`
 
-1. From a `PowerShell` or `cmd` terminal upgrade `npm`:
-
-   ```shell
-   ~> npm config set registry http://registry.npmjs.org/
-   ~> npm install -g npm
-   ```
-
-
 
 ## Test the Installation
 * See [[Workflow Initialization]]

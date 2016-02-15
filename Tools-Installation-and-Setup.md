@@ -1,8 +1,6 @@
 You need the following tools (instructions in the sections below):
 
 * [git](#git-on-windows).
-* [pandoc](#pandoc-on-windows).
-* [ImageMagick](#imagemagick).
 * [Jekyll](#jekyll-on-windows).
 * [node & npm](#node-and-npm)
 
@@ -11,7 +9,6 @@ You need the following tools (instructions in the sections below):
 
 ### Prerequisites
 [set you proxy environment variables](https://github.com/euctrl-pru/dotfiles/wiki/HTTP_PROXY-Setup), if not yet done.
-
 
 
 ### [Git](http://git-scm.com/) on Windows
@@ -43,19 +40,6 @@ The steps that follow are a subset of the instructions from [Julian Thilo](http:
    ~> gem install wdm
    ```
 
-
-### [Pandoc](http://johnmacfarlane.net/pandoc/) on Windows
-
-1. Choose the most recent release with a windows installer from the [download page](https://github.com/jgm/pandoc/releases), i.e. `v1.14.0.1` and follow the installer instructions.
-2. [Update `PATH`](https://github.com/euctrl-pru/dotfiles/wiki/PATH-setup) and prepend `C:\Users\<userid>\AppData\Local\Pandoc\` (of course substitute `<userid>` with the relevant value)
-
-
-### ImageMagick
-
-1. Download the latest official **portable** version from the [download page](http://www.imagemagick.org/script/binary-releases.php#windows) pick the most recent version zip file, `ImageMagick-<version>-<patch level>-portable-Q16-x64.zip` (<version> is something like `6.9.2` and <patch level> could be like `4`).
-2. Unzip it at `C:\opt\ImageMagick`
-
-1. [update your `PATH`](https://github.com/euctrl-pru/dotfiles/wiki/PATH-setup) and append `C:\opt\ImageMagick` to it
 
 
 ### Node and npm

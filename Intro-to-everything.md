@@ -1,0 +1,48 @@
+## Introduction to HTML, CSS, Javascript and D3.js
+
+* [Square](https://squareup.com)'s [Intro to D3.js](https://square.github.io/intro-to-d3/)
+  Briefly touches HTML, CSS, Javascript and D3. Just an high level overview, but useful.
+
+* Mozilla Developer Network
+  * [Web Literacy Map](https://teach.mozilla.org/activities/web-literacy/)
+  * [Learn the Web](https://developer.mozilla.org/en-US/Learn/Skills)
+  * [Learn HTML](https://developer.mozilla.org/en-US/Learn/HTML)
+  * [Learn CSS](https://developer.mozilla.org/en-US/Learn/CSS)
+  * [Learn Javascript](https://developer.mozilla.org/en-US/Learn/JavaScript)
+  * [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML), [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS), [SVG](https://developer.mozilla.org/en-US/docs/Web/SVG), [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript).
+
+* [W3Schools Tutorials](http://www.w3schools.com/)
+  * [HTML](http://www.w3schools.com/html/default.asp)
+  * [CSS](http://www.w3schools.com/css/default.asp)
+  * [Javascript](http://www.w3schools.com/js/default.asp)
+
+
+
+## D3.js
+
+* Malcolm Maclean, [D3 Tips and Tricks](http://www.d3noob.org/p/d3noob-downloads.html)
+* Scott Murray, [Interactive Data Visualization for the Web](http://chimera.labs.oreilly.com/books/1230000000345/)
+
+
+## Data Visualization
+
+* Stephen Few, "Information Dashboard Design: Displaying Data for At-a-Glance Monitoring," Analytics Press; Second Edition (August 15, 2013)
+  <br>The book is available in our PRU library (ask Enrico)
+  <br>Read (at least) Chapters 1-6.
+
+* Stephen Few, "Show Me the Numbers: Designing Tables and Graphs to Enlighten," Analytics Press; Second edition (June 1, 2012)
+  <br>The book is available in our PRU library (ask Enrico)
+
+* Alberto Cairo, "The Functional Art: An introduction to information graphics and visualization," New Riders; 1 edition (September 1, 2012)
+  <br>The book is available in our PRU library (ask Enrico)
+  <br>Read (at least) part I and II.
+
+* Edward R. Tufte, "The Visual Display of Quantitative Information," Graphics Pr; 2nd edition (January 2001)
+  <br>The book is available in our PRU library (ask Enrico)
+  <br>Read (at least) Chapters 2,3,4,5,6 and 8.
+
+* Edward R. Tufte, "Visual Explanations: Images and Quantities, Evidence and Narrative," Graphics Press (February 1997)
+
+* Edward R. Tufte, "Envisioning Information," Graphics Press (January 1990)
+  <br>The book is available in our PRU library (ask Enrico)
+  <br>Read (at least) Chapters 2 and 4.

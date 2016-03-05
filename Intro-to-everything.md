@@ -3,6 +3,9 @@
 * [Square](https://squareup.com)'s [Intro to D3.js](https://square.github.io/intro-to-d3/)
   Briefly touches HTML, CSS, Javascript and D3. Just an high level overview, but useful.
 
+* [Fundamentals for D3](http://alignedleft.com/tutorials/d3/fundamentals)
+  Very good intro.
+
 * Mozilla Developer Network
   * [Web Literacy Map](https://teach.mozilla.org/activities/web-literacy/)
   * [Learn the Web](https://developer.mozilla.org/en-US/Learn/Skills)

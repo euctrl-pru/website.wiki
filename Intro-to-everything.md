@@ -4,7 +4,10 @@
   Briefly touches HTML, CSS, Javascript and D3. Just an high level overview, but useful.
 
 * [Fundamentals for D3](http://alignedleft.com/tutorials/d3/fundamentals)
+
   Very good intro.
+
+* [How the Web works](https://www.eventedmind.com/classes/how-the-web-works-7f40254c/introduction-how-the-web-works-fd9f78b1)
 
 * Mozilla Developer Network
   * [Web Literacy Map](https://teach.mozilla.org/activities/web-literacy/)

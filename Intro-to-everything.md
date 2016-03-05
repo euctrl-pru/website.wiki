@@ -22,8 +22,7 @@
   * [CSS](http://www.w3schools.com/css/default.asp)
   * [Javascript](http://www.w3schools.com/js/default.asp)
 
-
-
+* [Eloquent Javascript](http://eloquentjavascript.net/)
 ## D3.js
 
 * Malcolm Maclean, [D3 Tips and Tricks](http://www.d3noob.org/p/d3noob-downloads.html)

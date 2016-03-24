@@ -6,9 +6,9 @@ Your team decided to make the site available on the Internet.
 
 # Precondition
 
-1. the patch or release branch has been merged into the `master` branch _AND_ the relevant tag has been issued. (see Integrator workflow)
+1. You have already cloned the `website` repo, see [[Workflow Initialization|Workflow Initialization]]
 
-1. You have already cloned the `website` repo, see [[Workflow Initialization|Workflow Initialization]].
+1. The patch or release branch has been merged into the `master` branch _AND_ the relevant tag has been issued. (see Integrator workflow)
 
 1. Your `master` branch is up-to-date
    ```bash

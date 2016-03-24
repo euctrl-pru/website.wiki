@@ -9,9 +9,17 @@ Your `master` branch is up-to-date
    ```
 
 # Steps
-1. PR can be [merged via the web browser](https://help.github.com/articles/merging-a-pull-request/) or the command line:
+
+1. PR or fix branch can be [merged via the web browser](https://help.github.com/articles/merging-a-pull-request/) or the command line:
 
    ```bash
-   (master) $ git pull origin es-fix-it
+   (website/master) $ git merge es-fix-it
    ```
 2. if there are no conflicts you are done, otherwise call for help
+
+1. If all is ok, tag it as a release or a bug-fix
+
+   ```bash
+   # tag latest commit as a bug fix, i.e. 2.3 is a release while 2.3.x is an x fix between two releases
+   (website/master) $ git tag -a v2.3.2 -m "update XYZZY."
+   ```

@@ -5,41 +5,36 @@ Your team decided to make the site available on the Internet.
 * publish `_site` (the repo for the generated web site):
 
 # Precondition
-You have already cloned the repo, see [[Workflow Initialization|Workflow Initialization]].
 
-Your `master` branch is up-to-date
+1. the patch or release branch has been merged into the `master` branch _AND_ the relevant tag has been issued.
+
+1. You have already cloned the `website` repo, see [[Workflow Initialization|Workflow Initialization]].
+
+1. Your `master` branch is up-to-date
    ```bash
    (master) $ git pull
    ```
 
 # Steps
 1. generate and test locally
-1. eventually upgrade the tools
-
-   ```bash
-   (master) $ bundler update
-   (master) $ git add Gemfile.lock
-   ```
 
 1. generate for the internet
 
    ```bash
-   (master) $ jekyll build
+   (master) $ bundle exec jekyll build
    ```
 
-1. publish the generated files to the relevant repo (and GitHub Pages will automatically serve it)
+1. publish the generated files to the relevant repo cloned in `../euctrl-pru.github.io`
    ```bash
-   (master) $ cd _site
-   (master) $ git add . # add all that has been generated
+   (website/master) $ cd ../euctrl-pru.github.io
+   # bring it up to date
+   (euctrl-pru.github.io/master) $ git pull
+   # remove everything but the .git directory
+   (euctrl-pru.github.io/master) $ rm -fr *
+   # recursively copy all generated website files
+   (euctrl-pru.github.io/master) $ cp -fR ../website/_site/* .
+   # add all that has been generated as next to be published
+   (master) $ git add --all . 
    (master) $ git commit -m "rebuilding site `date`"
-   (master) $ git push origin HEAD:master
-   ```
-
-* commit and push your changes in repo `website` (the source repo for the generated web site)
-
-   ```bash
-   (master) $ cd .. if you were still in `_site` ;-)
-   $ git add _site
-   $ git commit -m "updated _site with newest bells and whistles; ..."
-   $ git push
+   (master) $ git push origin master
    ```

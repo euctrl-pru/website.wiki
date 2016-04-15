@@ -5,19 +5,20 @@ You have already cloned the repo and created the feature brach, see [[Workflow I
 * [[set your local repo up|Workflow Initialization]]
 
    ```bash
-   $ git clone --recursive <remote repo> [<local repo name>]
+   $ git clone <remote repo> [<local repo name>]
+   ```
+   
+   For example:
+   
+   ```bash
+   $ git clone https://github.com/euctrl-pru/website.git website-demo
    ```
 
 * [[implement a new feature|Contributor Workflow]]
-  **Note**:if you need need to edit the `reference.md` do it via `generate_reference.sh`, and then
-
-   ```bash
-   $ source ./generate_reference.sh > references.md
-   ```
-
-1. [[The integrator will integrate|Integrator Workflow]]
-
-1. [[The Publisher will publish|Publisher Workflow]]
+ 
+  1. [[The integrator will integrate|Integrator Workflow]]
+  
+  1. [[The Publisher will publish|Publisher Workflow]]
 
 * check http://euctrl-pru.github.io (after some 10 minutes or so)
 

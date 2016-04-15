@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Tools Installation and Setup**
+
 You need the following tools (instructions in the sections below):
 
 * [git](#git-on-windows).

@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Rationale**
+
 * version control
 * use static generated site (do we rally need any web server?)
 * host on github

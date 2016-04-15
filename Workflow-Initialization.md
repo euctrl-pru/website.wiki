@@ -1,3 +1,6 @@
+> [Wiki](Home) ▸ **Workflow Initialization**
+
+
 ## Normal operations
 
 * clone the repo (and the submodule [pointing to the repo for the generated site])

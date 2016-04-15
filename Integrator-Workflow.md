@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Integrator Workflow**
+
 Your team has decided to give an ok to integrate a pull request (PR) in `master`, you are given the task to merge it.
 
 # Precondition

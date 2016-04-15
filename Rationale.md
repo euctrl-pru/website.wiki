@@ -1,9 +1,9 @@
 > [Wiki](Home) ▸ **Rationale**
 
-PRU website source and deployment is based on the following principles:
+PRU website (source and deployment) is based on the following principles:
 
 * usefulness of version control (for own safety and collaboration)
-* use static generated site (do we rally need any web server?)
+* use static generated site (do we really need any web server?)
 * use of open source
 
 We then decided to:

@@ -1,4 +1,4 @@
-[[[http://www.eurocontrol.int/sites/default/files/article/content/documents/visual-identity/ec-color-online-medium.png|alt="EUROCONTROL Logo"|height=210px|width=210px]]](http://www.eurocontrol.int)
+[[[http://www.eurocontrol.int/sites/default/files/article/content/documents/visual-identity/ec-color-online-large.png|alt="EUROCONTROL Logo"|height=210px|width=210px]]](http://www.eurocontrol.int)
 
 ### Setup
 - [[Rationale]]

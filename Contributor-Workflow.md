@@ -2,7 +2,7 @@
 
 
 # Precondition
-You have already cloned the repo and created the feature branch, see [[Workflow Initialization|Workflow Initialization]].
+You have already a lightly cloned the repo and created the feature branch.
 
 Create a feature branch (**convention**: prefix it with your initials, i.e. `es-` [when not contributing to a release branch]):
 

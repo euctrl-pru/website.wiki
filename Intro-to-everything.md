@@ -32,7 +32,7 @@
 * Scott Murray, [Interactive Data Visualization for the Web](http://chimera.labs.oreilly.com/books/1230000000345/)
 
 
-## Data Visualization
+## Data Visualization Books
 
 * Stephen Few, "Information Dashboard Design: Displaying Data for At-a-Glance Monitoring," Analytics Press; Second Edition (August 15, 2013)
   <br>The book is available in our PRU library (ask Enrico)
@@ -41,9 +41,13 @@
 * Stephen Few, "Show Me the Numbers: Designing Tables and Graphs to Enlighten," Analytics Press; Second edition (June 1, 2012)
   <br>The book is available in our PRU library (ask Enrico)
 
-* Alberto Cairo, "The Functional Art: An introduction to information graphics and visualization," New Riders; 1 edition (September 1, 2012)
+* Alberto Cairo, "[The Functional Art: An introduction to information graphics and visualization](http://www.thefunctionalart.com/)," New Riders; 1 edition (September 1, 2012)
   <br>The book is available in our PRU library (ask Enrico)
   <br>Read (at least) part I and II.
+
+* Alberto Cairo, "The Truthful Art: Data, Charts, and Maps for Communication," New Riders; 1 edition (February 28, 2016)
+  <br>The book could become available in our PRU library (ask Enrico)
+  <br>Probably you need to read it all ;-)
 
 * Edward R. Tufte, "The Visual Display of Quantitative Information," Graphics Pr; 2nd edition (January 2001)
   <br>The book is available in our PRU library (ask Enrico)
@@ -54,3 +58,18 @@
 * Edward R. Tufte, "Envisioning Information," Graphics Press (January 1990)
   <br>The book is available in our PRU library (ask Enrico)
   <br>Read (at least) Chapters 2 and 4.
+
+## Notable Examples
+
+* Jonathan Corum
+  - "[See, Think, Design, Produce](http://style.org/stdp3/)"
+  - "[Two Little Ducks](http://style.org/malofiej/)"
+
+* Mike Bostock
+  - "[For Example](https://bost.ocks.org/mike/example/)" + [video](https://vimeo.com/69448223)
+  - "[Let's Make a Map](https://bost.ocks.org/mike/map/)"
+  - "[Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)" + [video](https://vimeo.com/112319901)
+
+## Notable Tools
+
+* [Block Builder](http://blockbuilder.org/) (check the [search](http://blockbuilder.org/search)!)

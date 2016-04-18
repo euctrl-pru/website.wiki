@@ -61,7 +61,7 @@
 
 ## Notable Examples
 
-* Jonathan Corum
+* [Jonathan Corum](http://13pt.com/)
   - "[See, Think, Design, Produce](http://style.org/stdp3/)"
   - "[Two Little Ducks](http://style.org/malofiej/)"
 

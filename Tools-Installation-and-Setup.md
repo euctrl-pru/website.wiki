@@ -18,7 +18,18 @@ You need the following tools (instructions in the sections below):
 * Download the **64 bit portable** version of [Git for Windows](https://github.com/git-for-windows/git/releases).
 * Extract it in `C:\opt\git`
 
+#### Test it!
 
+* Open the Git for Windows shell from your Start menu
+* Create a new folder for your repositories called `C:\repos`
+* Execute the following command on the shell:
+  
+  ```shell
+  $ cd /c/repos/
+  $ git clone https://github.com/euctrl-pru/website.git
+  ```
+
+   If all goes well you will now have a local copy of your website repository in the specified folder
 
 ### Jekyll on Windows
 

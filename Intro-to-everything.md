@@ -96,6 +96,10 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
 
 * [Maarten Lambrechts](http://www.maartenlambrechts.be)
 
+* [Elijah Meeks](http://elijahmeeks.com/)
+  - [interactive radial (weather) plot](http://bl.ocks.org/emeeks/b57f4cc89dacd38fcdcd)
+  - [My year (2015) in review](http://elijahmeeks.com/#content/blog/2015_12_31_review)
+
 * [Open Viz Conference](https://openvisconf.com/)
   - [10 Takeaways from 2016's edition](https://medium.com/@sienaduplan/10-takeaways-from-22-data-visualization-practitioners-at-openvisconf-a4a3a5b96fcd#.vedw1shwa)
   - [2015's videos](https://openvisconf.com/2015/)
@@ -105,6 +109,7 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
   - [Free Trade Agreements](http://ftavis.com/#2014_Worldwide) (and [its design history](https://medium.com/@ahoiin/crafting-a-custom-mobile-friendly-data-visualization-cb91a3024064#.xf2i7hfj9))
   - [The Russia left behind](http://www.nytimes.com/newsgraphics/2013/10/13/russia/). Nice use of scrolling.
   - [Adam Pearce](http://roadtolarissa.com/)'s [stacked bump charts](http://roadtolarissa.com/stacked-bump/)
+  - [Susie Lu's radial weather plot](https://bl.ocks.org/susielu/b6bdb82045c2aa8225f5), see also [interactive version](http://bl.ocks.org/emeeks/b57f4cc89dacd38fcdcd) from Elijah Meeks
 
 ## Notable Tools
 

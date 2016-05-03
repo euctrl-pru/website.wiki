@@ -69,6 +69,12 @@
   - "[For Example](https://bost.ocks.org/mike/example/)" + [video](https://vimeo.com/69448223)
   - "[Let's Make a Map](https://bost.ocks.org/mike/map/)"
   - "[Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)" + [video](https://vimeo.com/112319901)
+  - all [his blocks](https://bost.ocks.org/mbostock)!
+
+* nice viz
+  - [Budget Forecast article in NYT](http://www.nytimes.com/interactive/2010/02/02/us/politics/20100201-budget-porcupine-graphic.html?_r=0) and [implementation in Vega](https://vega.github.io/vega-editor/?mode=vega&spec=budget_forecasts)
+  - [Free Trade Agreements](http://ftavis.com/#2014_Worldwide) (and [its design history](https://medium.com/@ahoiin/crafting-a-custom-mobile-friendly-data-visualization-cb91a3024064#.xf2i7hfj9))
+  - 
 
 ## Notable Tools
 

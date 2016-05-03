@@ -73,6 +73,9 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
   - "[Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)" + [video](https://vimeo.com/112319901)
   - all [his blocks](https://bost.ocks.org/mbostock)!
 
+* [Jim Vallandingham](http://vallandingham.me/)
+  - [Scroll talk](http://vallandingham.me/scroll_talk/)
+
 * [Jeff Heer](http://homes.cs.washington.edu/~jheer/)
   - his research group, [Interactive Data Lab (IDL)](http://idl.cs.washington.edu/), at UW
 

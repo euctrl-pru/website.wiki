@@ -73,10 +73,27 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
   - "[Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)" + [video](https://vimeo.com/112319901)
   - all [his blocks](https://bost.ocks.org/mbostock)!
 
-* nice viz
+* [Enrico Bertini](http://enrico.bertini.io/)
+  - [Deceptive Visualizations](http://fellinlovewithdata.com/research/deceptive-visualizations). What _NOT_ to do.
+
+* [Moritz Stefaner](http://truth-and-beauty.net/)
+
+* [Nicky Case](http://ncase.me/)
+
+* [Alberto Cairo](http://www.thefunctionalart.com/)
+
+* [Hadley Wickham](http://hadley.nz/)
+
+* [Maarten Lambrechts](http://www.maartenlambrechts.be)
+
+* [Open Viz Conference](https://openvisconf.com/)
+  - [10 Takeaways from 2016's edition](https://medium.com/@sienaduplan/10-takeaways-from-22-data-visualization-practitioners-at-openvisconf-a4a3a5b96fcd#.vedw1shwa)
+
+* nice visualizations
   - [Budget Forecast article in NYT](http://www.nytimes.com/interactive/2010/02/02/us/politics/20100201-budget-porcupine-graphic.html?_r=0) and [implementation in Vega](https://vega.github.io/vega-editor/?mode=vega&spec=budget_forecasts)
   - [Free Trade Agreements](http://ftavis.com/#2014_Worldwide) (and [its design history](https://medium.com/@ahoiin/crafting-a-custom-mobile-friendly-data-visualization-cb91a3024064#.xf2i7hfj9))
-  - 
+  - [The Russia left behind](http://www.nytimes.com/newsgraphics/2013/10/13/russia/). Nice use of scrolling.
+
 
 ## Notable Tools
 

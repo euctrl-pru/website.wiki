@@ -73,6 +73,10 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
   - "[Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)" + [video](https://vimeo.com/112319901)
   - all [his blocks](https://bost.ocks.org/mbostock)!
 
+* [Jason Davies](https://www.jasondavies.com/)
+  - fantastic contribution to [D3 extended map projections](https://github.com/d3/d3-geo-projection)
+  - [special/fancy map projections](https://www.jasondavies.com/maps/)
+
 * [Jim Vallandingham](http://vallandingham.me/)
   - [Scroll talk](http://vallandingham.me/scroll_talk/)
 

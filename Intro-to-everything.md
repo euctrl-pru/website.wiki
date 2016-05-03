@@ -114,3 +114,5 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
   - [d3-starterkit](https://github.com/1wheel/d3-starterkit)
   - [graph-scroll](http://1wheel.github.io/graph-scroll/)
   - [swoopy-drag](http://1wheel.github.io/swoopy-drag/)
+* [Chart Builder](https://github.com/Quartz/Chartbuilder/)
+* [Use `<iframe>` responsively](http://blog.apps.npr.org/pym.js/)

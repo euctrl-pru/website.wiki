@@ -34,6 +34,8 @@
 
 ## Data Visualization Books
 
+Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catalogues/Search.aspx) if not available in PRU.
+
 * Stephen Few, "Information Dashboard Design: Displaying Data for At-a-Glance Monitoring," Analytics Press; Second Edition (August 15, 2013)
   <br>The book is available in our PRU library (ask Enrico)
   <br>Read (at least) Chapters 1-6.

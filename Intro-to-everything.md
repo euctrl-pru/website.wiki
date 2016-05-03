@@ -88,6 +88,7 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
 
 * [Open Viz Conference](https://openvisconf.com/)
   - [10 Takeaways from 2016's edition](https://medium.com/@sienaduplan/10-takeaways-from-22-data-visualization-practitioners-at-openvisconf-a4a3a5b96fcd#.vedw1shwa)
+  - [2015's videos](https://openvisconf.com/2015/)
 
 * nice visualizations
   - [Budget Forecast article in NYT](http://www.nytimes.com/interactive/2010/02/02/us/politics/20100201-budget-porcupine-graphic.html?_r=0) and [implementation in Vega](https://vega.github.io/vega-editor/?mode=vega&spec=budget_forecasts)

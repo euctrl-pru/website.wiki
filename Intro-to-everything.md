@@ -102,3 +102,7 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
 ## Notable Tools
 
 * [Block Builder](http://blockbuilder.org/) (check the [search](http://blockbuilder.org/search)!)
+* [D3 Tiny Tools - writing reusable D3](http://1wheel.github.io/talks/tiny-tools/#/)
+  - [d3-jetpack](https://github.com/gka/d3-jetpack)
+  - [d3-starterkit](https://github.com/1wheel/d3-starterkit)
+  - [graph-scroll](http://1wheel.github.io/graph-scroll/)

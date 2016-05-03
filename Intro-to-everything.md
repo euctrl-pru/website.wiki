@@ -73,6 +73,9 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
   - "[Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)" + [video](https://vimeo.com/112319901)
   - all [his blocks](https://bost.ocks.org/mbostock)!
 
+* [Jeff Heer](http://homes.cs.washington.edu/~jheer/)
+  - his research group, [Interactive Data Lab (IDL)](http://idl.cs.washington.edu/), at UW
+
 * [Enrico Bertini](http://enrico.bertini.io/)
   - [Deceptive Visualizations](http://fellinlovewithdata.com/research/deceptive-visualizations). What _NOT_ to do.
 

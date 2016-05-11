@@ -42,7 +42,7 @@ The steps that follow are a subset of the instructions from [Julian Thilo](http:
 
 1. download the [Ruby DevKit](http://rubyinstaller.org/downloads/) **for use with Ruby 2.0 and above (x64 - 64bits only)**
 2. extract it in `C:\opt\RubyDevKit\`
-3. follow the instructions from [here](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/#install-the-ruby-devkit) (but adapt them to reflect the fact we have installed the kit in a slightly different place)
+3. follow the instructions from [here](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/#install-the-ruby-devkit) (but adapt them to reflect the fact we have installed the kit in a slightly different place). Your 
 
 
 1. From a `PowerShell` or `cmd` terminal install `jekyll` and `bundler`:

@@ -5,6 +5,7 @@ You need the following tools (instructions in the sections below):
 * [git](#git-on-windows).
 * [Jekyll](#jekyll-on-windows).
 * [node & npm](#node-and-npm)
+* [general congifs](#general-configs)
 
 
 ## Installation ##
@@ -65,6 +66,13 @@ The steps that follow are a subset of the instructions from [Julian Thilo](http:
 1. Extract it in `C:\opt\nodejs`
 1. Copy `C:\opt\nodejs\node_modules\npm\bin\node` in `C:\opt\nodejs`
 
+## General Configs
+
+* `git push` will push commits and tags at the same time:
+
+  ```shell
+  $ git config --global push.followTags true
+  ```
 
 ## Test the Installation
 * See [[Workflow Initialization]]

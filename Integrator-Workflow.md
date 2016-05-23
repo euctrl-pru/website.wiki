@@ -6,13 +6,18 @@ Your team has decided to give an ok to integrate a pull request (PR) in `master`
 
 1. You have already cloned the repo, see [[Workflow Initialization|Workflow Initialization]].
 
-Your `master` branch is up-to-date
+2. Your `master` branch is up-to-date
    ```bash
    (master) $ git pull
    ```
 
 2. The release branch (i.e. `201605-release`) or fix (i.e. `201605-release-fix02`) has successfully been build by [TravisCI](https://travis-ci.org/euctrl-pru/website/builds) and has no merge conflicts
 
+3. you configuration is such that tags will be pished with commits:
+
+   ```shell
+   $ git config --global push.followTags true
+   ```
 
 # Steps
 

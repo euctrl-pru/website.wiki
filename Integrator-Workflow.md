@@ -16,7 +16,7 @@ Your `master` branch is up-to-date
 
 # Steps
 
-1. tag the latest release/fix commit so that Travis CI will automatically trigger a deployment when you will merge:
+1. **tag** the latest release/fix commit so that Travis CI will automatically trigger a deployment when you will merge:
 
    ```shell
    (website/master) $ git checkout 201605-release-fix05

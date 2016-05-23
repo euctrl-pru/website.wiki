@@ -2,22 +2,36 @@
 
 Your team has decided to give an ok to integrate a pull request (PR) in `master`, you are given the task to merge it.
 
-# Precondition
-You have already cloned the repo, see [[Workflow Initialization|Workflow Initialization]].
+# Preconditions
+
+1. You have already cloned the repo, see [[Workflow Initialization|Workflow Initialization]].
 
 Your `master` branch is up-to-date
    ```bash
    (master) $ git pull
    ```
 
+2. The release branch (i.e. `201605-release`) or fix (i.e. `201605-release-fix02`) has successfully been build by [TravisCI](https://travis-ci.org/euctrl-pru/website/builds) and has no merge conflicts
+
+
 # Steps
+
+1. tag the latest release/fix commit so that Travis CI will automatically trigger a deployment when you will merge:
+
+   ```shell
+   (website/master) $ git checkout 201605-release-fix05
+   (website/201605-release-fix05) $ git tag -af v2.5.5 -m "Fifth Fix for May 2016 Release"
+   (website/201605-release-fix05) $ git push --set-upstream origin 201605-release-fix05
+   ```
 
 1. PR or fix branch can be [merged via the web browser](https://help.github.com/articles/merging-a-pull-request/) or the command line:
 
-   ```bash
-   (website/master) $ git merge es-fix-it
+   ```shell
+   (website/201605-release-fix05) $ git chekout master
+   (website/master) $ git merge 201605-release-fix05
+   (website/master) $ git push
    ```
-2. if there are no conflicts you are done, otherwise call for help
+2. Check TraviCI and euctrl-pru.github.io branch
 
 1. If all is ok, tag it as a release or a bug-fix
 

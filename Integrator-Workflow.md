@@ -26,13 +26,13 @@ Your team has decided to give an ok to integrate a pull request (PR) in `master`
    ```shell
    (website/master) $ git checkout 201605-release-fix05
    (website/201605-release-fix05) $ git tag -af v2.5.5 -m "Fifth Fix for May 2016 Release"
-   (website/201605-release-fix05) $ git push --set-upstream origin 201605-release-fix05
+   (website/201605-release-fix05) $ git push --follow-tags --set-upstream origin 201605-release-fix05
    ```
 
 1. PR or fix branch can be [merged via the web browser](https://help.github.com/articles/merging-a-pull-request/) or the command line:
 
    ```shell
-   (website/201605-release-fix05) $ git chekout master
+   (website/201605-release-fix05) $ git checkout master
    (website/master) $ git merge 201605-release-fix05
    (website/master) $ git push
    ```

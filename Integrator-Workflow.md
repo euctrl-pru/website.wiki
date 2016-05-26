@@ -13,7 +13,7 @@ Your team has decided to give an ok to integrate a pull request (PR) in `master`
 
 2. The release branch (i.e. `201605-release`) or fix (i.e. `201605-release-fix02`) has successfully been build by [TravisCI](https://travis-ci.org/euctrl-pru/website/builds) and has no merge conflicts
 
-3. you configuration is such that tags will be pished with commits:
+3. you configuration is such that tags will be pushed with commits (this is needed only once per machine):
 
    ```shell
    $ git config --global push.followTags true

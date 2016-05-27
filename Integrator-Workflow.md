@@ -1,6 +1,7 @@
 > [Wiki](Home) ▸ **Integrator Workflow**
 
-Your team has decided to give an ok to integrate a pull request (PR) in `master`, you are given the task to merge it.
+Your team has decided to integrate a pull request (PR) in
+`master`, you are given the task to merge it.
 
 # Preconditions
 
@@ -11,37 +12,71 @@ Your team has decided to give an ok to integrate a pull request (PR) in `master`
    (master) $ git pull
    ```
 
-2. The release branch (i.e. `201605-release`) or fix (i.e. `201605-release-fixME`) has successfully been build by [TravisCI](https://travis-ci.org/euctrl-pru/website/builds) and has no merge conflicts
+2. The release branch (i.e. `201605-release`) or fix (i.e.
+   `201605-release-fixME`) has successfully been build by
+   [TravisCI](https://travis-ci.org/euctrl-pru/website/builds) and has no merge
+   conflicts
 
-3. you configuration is such that tags will be pushed with commits (this is needed only once per machine):
+3. you configuration is such that tags will be pushed with commits (this is
+   needed only once per machine):
 
    ```shell
    $ git config --global push.followTags true
    ```
 
+
+
 # Steps
 
-1. check which is the latest tag used for the relevant release, i.e. for 2016 (v2) May (5) release it could be v2.5.4 
-1. **tag** the latest release/fix commit so that Travis CI will automatically trigger a deployment when you will merge:
+1. switch to the relevant branch, i.e. the bugfix one:
 
    ```shell
-   (website/master) $ git checkout 201605-release-fixIT
-   (website/201605-release-fix05) $ git tag -af v2.5.5 -m "Fifth Fix for May 2016 Release"
-   (website/201605-release-fix05) $ git push origin --follow-tags --set-upstream origin 201605-release-fixIT
+   (master) $ git checkout 201605-release-fixIT
    ```
 
-1. PR or fix branch can be [merged via the web browser](https://help.github.com/articles/merging-a-pull-request/) or the command line:
+1. check which is the latest tag used for the relevant release, i.e. for 2016
+   (v2) May (5) release it could be `v2.5.4`
 
    ```shell
-   (website/201605-release-fix05) $ git checkout master
-   (website/master) $ git merge 201605-release-fix05
+   (201605-release-fixIT) $ git tag -l
+   v2.2.0
+   v2.2.1
+   v2.3.0
+   v2.3.1
+   v2.3.2
+   v2.4.0
+   v2.4.1
+   v2.4.2
+   v2.5.0
+   v2.5.1
+   v2.5.2
+   v2.5.3
+   v2.5.4
+   ```
+
+1. **tag** the latest release/fix commit so that Travis CI will automatically
+   trigger a deployment when you will merge:
+
+   ```shell
+   (website/201605-release-fixIT) $ git tag -af v2.5.5 -m "Fifth Fix for May 2016 Release"
+   (website/201605-release-fixIT) $ git push origin --follow-tags -u origin 201605-release-fixIT
+   ```
+
+1. PR or fix branch can be
+   [merged via the web browser](https://help.github.com/articles/merging-a-pull-request/)
+   or the command line:
+
+   ```shell
+   (website/201605-release-fixIT) $ git checkout master
+   (website/master) $ git merge 201605-release-fixIT
    (website/master) $ git push
    ```
-2. Check TraviCI and euctrl-pru.github.io branch
 
-1. If all is ok, tag it as a release or a bug-fix
+1. Check [TraviCI](https://travis-ci.org/euctrl-pru/website) and make sure the
+   automatic build succeeded
 
-   ```bash
-   # tag latest commit as a bug fix, i.e. 2.3 is a release while 2.3.x is an x fix between two releases
-   (website/master) $ git tag -a v2.3.2 -m "update XYZZY."
-   ```
+1. Check [euctrl-pru.github.io commits](https://github.com/euctrl-pru/euctrl-pru.github.io/commits/master)
+   in order to see that a new one has been added by TravisCI.
+
+1. Wait some minutes to check [ansperformance.eu](http://ansperformance.eu) for the relevant changes.
+

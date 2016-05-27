@@ -72,7 +72,11 @@ This workflow is further elaborated in the [[Integrator Workflow]] page.
 The publisher workflow is used to publish (fixes/updates of) releases.
 This workflow is automated via the use of cloud services as provided by TravisCI.
 
-This workflow is further elaborated in the [[Publisher Workflow]] page.
+This workflow is further elaborated in the [[Publisher Workflow]] page
+and displayed in the diagram below:
+
+![Publication via TravisCI](images/ci.png)
+
 
 
 [githubflow]: https://guides.github.com/introduction/flow/ "Understanding the GitHub Flow"

@@ -17,7 +17,7 @@ We have two repositories:
 
 ## Workflows
 
-[[blob/master/images/workflow.png]]
+![Workflows](images/workflows.png)
 
 * [[implement a new feature|Contributor Workflow]]
  

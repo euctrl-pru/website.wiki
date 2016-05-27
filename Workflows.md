@@ -17,6 +17,23 @@ We have two repositories:
 
 ## Workflows
 
+We have 2 type of activities:
+
+* development of next website release
+* fix of currently published release
+* publish a (fix/update of) release
+
+Development happens in a branch named `<4-digit-year><2-digit-month>-release`, i.e. `201606-release`,
+and is performed by a team member playing the role of a *Contributor*.
+
+Fixes or updated to currently published content are carried out by a team member playing the role
+of a *Maintainer* in a branch (of latest `master`) conventionally named
+`<4-digit-year><2-digit-month>-release-fix<whatever>`, i.e. `201606-release-fix-DO-IT`.
+
+The publication of (a fix of) a release is triggered by a team member playing the role of *Integrator*
+and performed automatically by TravisCI web services.
+
+The following diagram summarizes where and who does what:
 ![Workflows](images/workflows.png)
 
 

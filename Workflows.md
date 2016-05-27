@@ -17,11 +17,11 @@ We have two repositories:
 
 ## Workflows
 
-We have 2 types of activities:
+We have 3 types of activities:
 
 * development of next website release
 * fix of currently published release
-* publish a (fix/update of) release
+* publication of a (fix/update of) release
 
 Development happens in a branch named `<4-digit-year><2-digit-month>-release`, i.e. `201606-release`,
 and is performed by a team member playing the role of a *Contributor*.

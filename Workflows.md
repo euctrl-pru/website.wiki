@@ -19,14 +19,43 @@ We have two repositories:
 
 ![Workflows](images/workflows.png)
 
-* [[implement a new feature|Contributor Workflow]]
- 
-  1. [[The integrator will integrate|Integrator Workflow]]
-  
-  1. [[The Publisher will publish|Publisher Workflow]]
 
-* check http://euctrl-pru.github.io (after some 10 minutes or so)
+### Contributor Workflow
 
+The contributor workflow is the bit of work that happens when we prepare the next release of the website.
+We work in a branch conventionally named `<4-digit-year><2-digit-month>-release`, i.e. `201606-release`
+for the June 2016 release.
+
+This workflow is further elaborated in the [[Contributor Workflow]] page.
+
+
+### Maintainer Workflow
+
+The maintainer workflow comprises the activities carried out in order to publish fixes or updates between releases.
+We work in a branch conventionally named `<4-digit-year><2-digit-month>-release-fix<something>`, i.e. `201605-release-fixME` for an update of published May 2016 release (while we are developing the June release).
+
+This workflow is further elaborated in the [[Maintainer Workflow]] page.
+
+
+
+
+### Integrator Workflow
+
+The integrator workflow is used to transfer (fixes/updates of) releases to the `master`
+branch in order to officially terminate development or bug fixes.
+We work in a branch as created in the maintainer or contributor workflow.
+
+This workflow is further elaborated in the [[Integrator Workflow]] page.
+
+
+
+
+### Publisher Workflow
+
+The publisher workflow is used to publish (fixes/updates of) releases.
+This workflow is automated via the use of cloud services as provided by TravisCI.
+
+This workflow is further elaborated in the [[Publisher Workflow]] page.
 
 
 [githubflow]: https://guides.github.com/introduction/flow/ "Understanding the GitHub Flow"

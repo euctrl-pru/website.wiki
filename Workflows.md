@@ -21,12 +21,12 @@ We have 3 types of activities:
 
 * development of next website release
 * fix of currently published release
-* publication of a (fix/update of) release
+* publication of a (fix/update of a) release
 
 Development happens in a branch named `<4-digit-year><2-digit-month>-release`, i.e. `201606-release`,
 and is performed by a team member playing the role of a *Contributor*.
 
-Fixes or updated to currently published content are carried out by a team member playing the role
+Fixes or updates to currently published content are carried out by a team member playing the role
 of a *Maintainer* in a branch (of latest `master`) conventionally named
 `<4-digit-year><2-digit-month>-release-fix<whatever>`, i.e. `201606-release-fix-DO-IT`.
 
@@ -48,7 +48,7 @@ This workflow is further elaborated in the [[Contributor Workflow]] page.
 
 ### Maintainer Workflow
 
-The maintainer workflow comprises the activities carried out in order to publish fixes or updates between releases.
+The maintainer workflow deals with the development of fixes or updates between releases.
 We work in a branch conventionally named `<4-digit-year><2-digit-month>-release-fix<something>`, i.e. `201605-release-fixME` for an update of published May 2016 release (while we are developing the June release).
 
 This workflow is further elaborated in the [[Maintainer Workflow]] page.

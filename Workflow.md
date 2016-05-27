@@ -17,6 +17,7 @@ We have two repositories:
 
 ## Workflows
 
+![Workflows](images/workflow.png)
 
 * [[implement a new feature|Contributor Workflow]]
  

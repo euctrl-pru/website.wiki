@@ -5,8 +5,8 @@
 - [[Tools Installation and Setup]]
 - [[Intro to everything]]
 
-### Workflow
-- [[Workflow]]
+### Workflows
+- [[Workflows]]
 - [[Workflow Initialization]]
 - [[Contributor Workflow]]
   - [[Local Testing]]

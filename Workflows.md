@@ -17,7 +17,7 @@ We have two repositories:
 
 ## Workflows
 
-We have 2 type of activities:
+We have 2 types of activities:
 
 * development of next website release
 * fix of currently published release

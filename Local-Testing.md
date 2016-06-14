@@ -3,7 +3,7 @@
 Within your branch:
 
 ```shell
-(201605-release-fixME) $ bundle exec jekyll serve --future --config _config.yml,_config_dev.yml
+(201605-release-fixME) $ JEKYLL_ENV=development bundle exec jekyll serve --future --config _config.yml,_config_dev.yml
 ```
 
 The two config files are concatenated and the second one, `_config_dev.yml`,

@@ -43,7 +43,7 @@ or track and contribute on the already created release development branch
    feature is ok (and the rest has not been broken!)
 
    ```shell
-   (es-fix-it) $ bundle exec jekyll serve --future --config _config.yml,_config_dev.yml
+   (es-fix-it) $ JEKYLL_ENV=development bundle exec jekyll serve --future --config _config.yml,_config_dev.yml
    ```
 
 The two config files are concatenated and the second one, `_config_dev.yml`,

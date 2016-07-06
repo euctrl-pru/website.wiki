@@ -22,7 +22,7 @@ Build the site for production (`website` repo):
 Copy the generate site in the publication repo `euctrl-pru.github`:
 
 ```
-(master/website) $ cd ../euctrl-pru.github
+(master/website) $ cd ../euctrl-pru.github.io
 (master/euctrl-pru.github) $ git rm -rf * > /dev/null
 (master/euctrl-pru.github) $ cp -r  ../website/_site/* .
 ```

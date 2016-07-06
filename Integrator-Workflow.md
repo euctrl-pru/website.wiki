@@ -59,7 +59,7 @@ Your team has decided to integrate a pull request (PR) in
 
    ```shell
    (website/201605-release-fixIT) $ git tag -af v2.5.5 -m "Fifth Fix for May 2016 Release"
-   (website/201605-release-fixIT) $ git push origin --follow-tags -u origin 201605-release-fixIT
+   (website/201605-release-fixIT) $ git push origin --follow-tags 201605-release-fixIT
    ```
 
 1. PR or fix branch can be

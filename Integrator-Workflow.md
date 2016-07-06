@@ -33,12 +33,20 @@ Your team has decided to integrate a pull request (PR) in
    ```shell
    (master) $ git checkout 201605-release-fixIT
    ```
+1. make sure everything compiles and works ok
+
+1. switch to `master` and merge the relevant branch:
+
+   ```shell
+   (master) $ git checkout master
+   (master) $ git merge 201605-release-fixIT
+   ```
 
 1. check which is the latest tag used for the relevant release, i.e. for 2016
    (v2) May (5) release it could be `v2.5.4`
 
    ```shell
-   (201605-release-fixIT) $ git tag -l
+   (master) $ git tag -l
    v2.2.0
    v2.2.1
    v2.3.0
@@ -58,18 +66,8 @@ Your team has decided to integrate a pull request (PR) in
    trigger a deployment when you will merge:
 
    ```shell
-   (website/201605-release-fixIT) $ git tag -af v2.5.5 -m "Fifth Fix for May 2016 Release"
-   (website/201605-release-fixIT) $ git push origin --follow-tags 201605-release-fixIT
-   ```
-
-1. PR or fix branch can be
-   [merged via the web browser](https://help.github.com/articles/merging-a-pull-request/)
-   or the command line:
-
-   ```shell
-   (website/201605-release-fixIT) $ git checkout master
-   (website/master) $ git merge 201605-release-fixIT
-   (website/master) $ git push
+   (master) $ git tag -af v2.6.0 -m "June 2016 Release"
+   (master) $ git push origin --follow-tags master
    ```
 
 1. Check [TraviCI](https://travis-ci.org/euctrl-pru/website) and make sure the

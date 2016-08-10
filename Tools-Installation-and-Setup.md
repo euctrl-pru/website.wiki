@@ -4,8 +4,8 @@ You need the following tools (instructions in the sections below):
 
 * [git](#git-on-windows).
 * [Jekyll](#jekyll-on-windows).
-* [node & npm](#node-and-npm)
-* [general congifs](#general-configs)
+* [SQLcl](#oracle-sqlcl)
+* [general configs](#general-configs)
 
 
 ## Installation ##

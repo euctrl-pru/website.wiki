@@ -36,14 +36,31 @@ You need the following tools (instructions in the sections below):
 
 The steps that follow are a subset of the instructions from [Julian Thilo](http://jekyll-windows.juthilo.com/) for installing Jekyll on Windows.
 
-1. Download [Ruby](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/#install-ruby) `v2.1.7`.
-2. Extract it in `C:\opt\Ruby21-x64`).
-3. [Update `PATH`](https://github.com/euctrl-pru/dotfiles/wiki/PATH-setup) and prepend it with `C:\opt\Ruby21-x64\bin`.
+1. Download [RubyInstaller](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/#install-ruby) `v2.2.x`.
+2. Install it in `C:\opt\Ruby22-x64`).
+3. [Update `PATH`](https://github.com/euctrl-pru/dotfiles/wiki/PATH-setup) and prepend it with `C:\opt\Ruby22-x64\bin`.
 
 
 1. download the [Ruby DevKit](http://rubyinstaller.org/downloads/) **for use with Ruby 2.0 and above (x64 - 64bits only)**
 2. extract it in `C:\opt\RubyDevKit\`
-3. follow the instructions from [here](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/#install-the-ruby-devkit) (but adapt them to reflect the fact we have installed the kit in a slightly different place). Your 
+3. follow the instructions as from [here](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/#install-the-ruby-devkit) in a MS Windows terminal:
+
+   ```shell
+   C:\Users\xyzzy> cd C:\opt\RubyDevKit\
+   C:\opt\RubyDevKit> ruby dk.rb init
+   ```
+
+   Edit the generate `config.yml` file and put at the end:
+
+   ```text
+   - C:/opt/Ruby22-x64
+   ```
+
+   Then run:
+
+   ```shell
+   C:\opt\RubyDevKit> ruby dk.rb install
+   ```
 
 
 1. From a `PowerShell` or `cmd` terminal install `jekyll` and `bundler`:

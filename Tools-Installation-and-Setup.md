@@ -55,16 +55,15 @@ The steps that follow are a subset of the instructions from [Julian Thilo](http:
    ```
 
 
+### Oracle SQLcl
+1. Download [Command Line - SQLcl](http://www.oracle.com/technetwork/developer-tools/sql-developer/downloads/index.html) 
+1. Unzip it under `C:\opt\`, it will create a folder like `C:\opt\sqlcl-4.2.0.16.175.1027-no-jre`
+1. Update PATH with `C:\opt\sqlcl-4.2.0.16.175.1027-no-jre\sqlcl\bin` (according to the version you installed)
 
-### Node and npm
 
-1. Download the [latest `node.js`](http://nodejs.org/dist/latest/win-x64/)
-2. Put it in `C:\opt\nodejs`
-1.  [update your `PATH`](https://github.com/euctrl-pru/dotfiles/wiki/PATH-setup) and append `C:\opt\nodejs` to it
+### Oracle SQL Developer (optional, i.e. if you do not have TOAD)
+See [this page](https://github.com/euctrl-pru/dotfiles/wiki/Setup#oracle-sql-developer)
 
-3. Download the [latest `npm` zip](http://nodejs.org/dist/npm/), i.e. [`npm-1.4.9`](http://nodejs.org/dist/npm/npm-1.4.9.zip)
-1. Extract it in `C:\opt\nodejs`
-1. Copy `C:\opt\nodejs\node_modules\npm\bin\node` in `C:\opt\nodejs`
 
 ## General Configs
 

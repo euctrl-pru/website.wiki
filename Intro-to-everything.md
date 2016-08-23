@@ -1,7 +1,12 @@
 > [Wiki](Home) ▸ **Intro to Everything**
 
+## Table of Contents
+[Introduction to HTML, CSS, Javascript and D3.js (and Visualization)](#introduction-to-html-css-javascript-and-d3js-and-visualization)
 
-## Introduction to HTML, CSS, Javascript and D3.js
+[Introduction to Git and Github](#introduction-to-git-and-github)
+
+
+# Introduction to HTML, CSS, Javascript and D3.js (and Visualization)
 
 * [Square](https://squareup.com)'s [Intro to D3.js](https://square.github.io/intro-to-d3/)
   Briefly touches HTML, CSS, Javascript and D3. Just an high level overview, but useful.
@@ -26,7 +31,8 @@
   * [Javascript](http://www.w3schools.com/js/default.asp)
 
 * [Eloquent Javascript](http://eloquentjavascript.net/)
-## D3.js
+
+### D3.js
 
 * Malcolm Maclean, [D3 Tips and Tricks](http://www.d3noob.org/p/d3noob-downloads.html)
 * Scott Murray, [Interactive Data Visualization for the Web](http://chimera.labs.oreilly.com/books/1230000000345/)
@@ -121,3 +127,7 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
   - [swoopy-drag](http://1wheel.github.io/swoopy-drag/)
 * [Chart Builder](https://github.com/Quartz/Chartbuilder/)
 * [Use `<iframe>` responsively](http://blog.apps.npr.org/pym.js/)
+
+# Introduction to Git and Github
+
+* [slides](https://github.com/lisacharlotterost/talk-slides/blob/master/1608_GithubGuide/githubguide.pdf) from [@lisacrost](https://twitter.com/lisacrost)

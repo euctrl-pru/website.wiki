@@ -30,26 +30,38 @@ the specialization...):
 Here are other resource that could be of help:
 
 * Tidy data (*tidyr*): see this (slightly outdated) [article](https://www.jstatsoft.org/article/view/v059i10/v59i10.pdf).
+
   See also *Chapter 9 Data Transformation* in the second edition of "ggplot2 - Elegant Graphics for Data Analysis"
   (Hadley Wickham, the author, posted a pdf version of the book: use you search skills to have a look.)
   [It looks like there is a [github repo of the book](https://github.com/hadley/ggplot2-book)]
+
 * Data manipulations (*dplyr*): The goal of dplyr is to provide verbs (functions) that help you solve the
   most common 95% of data manipulation problems.
+  
   See also *Chapter 10 Data Analysis* in the second edition of "ggplot2 - Elegant Graphics for Data Analysis"
   (Hadley Wickham, the author, posted a pdf version of the book: use you search skills to have a look).
   [It looks like there is a [github repo of the book](https://github.com/hadley/ggplot2-book)]
   [Data Wrangling cheatsheet](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf) (PDF).
+
 * Create graphics that help you understand your data (*ggplot2*):
   [ggplot2](https://cran.r-project.org/web/packages/ggplot2/vignettes/extending-ggplot2.html) is the R package
   that you should have a look at.
+  
   We, PRU, have a physical copy of the first edition of "ggplot2 - Elegant Graphics for Data Analysis",
   ask Enrico.
+  
   The second edition contains two interesting chapters, *Chapter 9 Data Analysis* on tidy data
   via _tidyr_  and *Chapter 10 Data Transformation* on data wrangling via _dplyr_.
+  
   [Data Visualization Cheat Sheet](https://www.rstudio.com/wp-content/uploads/2015/12/ggplot2-cheatsheet-2.0.pdf)
+
+
 * [R for Data Science](http://r4ds.had.co.nz/): this is work in prohress and freely available.
+
 * [R Packages](http://r-pkgs.had.co.nz/): a book about how to most efficiently write and document R packages.
+
 * [Advanced R](http://adv-r.had.co.nz/): a book about the nitty gritty details of the R system.
+
   We, PRU, have a paper copy of the book, ask Enrico if interested.
 
 

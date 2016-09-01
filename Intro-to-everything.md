@@ -1,9 +1,68 @@
 > [Wiki](Home) ▸ **Intro to Everything**
 
 ## Table of Contents
+
+[Introduction to R and RStudio](#introduction-to-r-and-rstudio)
+
 [Introduction to HTML, CSS, Javascript and D3.js (and Visualization)](#introduction-to-html-css-javascript-and-d3js-and-visualization)
 
 [Introduction to Git and Github](#introduction-to-git-and-github)
+
+# Introduction to R and RStudio
+
+R is a free/open source programming language and software environment
+for statistical computing and graphics.
+
+R and its libraries implement a wide variety of statistical and graphical techniques,
+including linear and nonlinear modelling, classical statistical tests,
+time-series analysis, classification, clustering, and others.
+
+The best way to start learning some basics and witness the potentials of R and its ecosystem is
+to subscribe to few of the Data Science Specialization classes on Coursera
+(you can still access then for free, but you can always propose to your manager to join
+the specialization...):
+
+1. [The Data Scientist’s Toolbox](https://www.coursera.org/learn/data-scientists-tools)
+1. [R Programming](https://www.coursera.org/learn/r-programming)
+1. [Getting and Cleaning Data](https://www.coursera.org/learn/data-cleaning)
+1. [Exploratory Data Analysis](https://www.coursera.org/learn/exploratory-data-analysis)
+
+Here are other resource that could be of help:
+
+* Tidy data (*tidyr*): see this (slightly outdated) [article](https://www.jstatsoft.org/article/view/v059i10/v59i10.pdf).
+  See also *Chapter 9 Data Transformation* in the second edition of "ggplot2 - Elegant Graphics for Data Analysis"
+  (Hadley Wickham, the author, posted a pdf version of the book: use you search skills to have a look.)
+  [It looks like there is a [github repo of the book](https://github.com/hadley/ggplot2-book)]
+* Data manipulations (*dplyr*): The goal of dplyr is to provide verbs (functions) that help you solve the
+  most common 95% of data manipulation problems.
+  See also *Chapter 10 Data Analysis* in the second edition of "ggplot2 - Elegant Graphics for Data Analysis"
+  (Hadley Wickham, the author, posted a pdf version of the book: use you search skills to have a look).
+  [It looks like there is a [github repo of the book](https://github.com/hadley/ggplot2-book)]
+  [Data Wrangling cheatsheet](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf) (PDF).
+* Create graphics that help you understand your data (*ggplot2*):
+  [ggplot2](https://cran.r-project.org/web/packages/ggplot2/vignettes/extending-ggplot2.html) is the R package
+  that you should have a look at.
+  We, PRU, have a physical copy of the first edition of "ggplot2 - Elegant Graphics for Data Analysis",
+  ask Enrico.
+  The second edition contains two interesting chapters, *Chapter 9 Data Analysis* on tidy data
+  via _tidyr_  and *Chapter 10 Data Transformation* on data wrangling via _dplyr_.
+  [Data Visualization Cheat Sheet](https://www.rstudio.com/wp-content/uploads/2015/12/ggplot2-cheatsheet-2.0.pdf)
+* [R for Data Science](http://r4ds.had.co.nz/): this is work in prohress and freely available.
+* [R Packages](http://r-pkgs.had.co.nz/): a book about how to most efficiently write and document R packages.
+* [Advanced R](http://adv-r.had.co.nz/): a book about the nitty gritty details of the R system.
+  We, PRU, have a paper copy of the book, ask Enrico if interested.
+
+
+RStudio Desktop is an integrated development environment that makes it easy to organise your R work.
+RStudio, the company, makes a huge contribution to the R ecosystem, see for example their
+[Cheatsheets](https://www.rstudio.com/resources/cheatsheets/).
+
+R in the social media: I personally learn a lot from Twitter searching for `#rstat` and
+following people like [@hadleywickham](https://twitter.com/hadleywickham),
+[@drob](https://twitter.com/drob), [@lenkiefer](https://twitter.com/lenkiefer),
+[@rdpeng](https://twitter.com/rdpeng), [@JennyBryan](https://twitter.com/JennyBryan),
+[@xieyihui](https://twitter.com/xieyihui) and many others.
+
 
 
 # Introduction to HTML, CSS, Javascript and D3.js (and Visualization)

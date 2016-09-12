@@ -5,6 +5,7 @@ You need the following tools (instructions in the sections below):
 * [git](#git-on-windows).
 * [Jekyll](#jekyll-on-windows).
 * [SQLcl](#oracle-sqlcl)
+* [R and RStudio Desktop](#r-and-r-studio)
 * [general configs](#general-configs)
 
 
@@ -80,6 +81,15 @@ The steps that follow are a subset of the instructions from [Julian Thilo](http:
 
 ### Oracle SQL Developer (optional, i.e. if you do not have TOAD)
 See [this page](https://github.com/euctrl-pru/dotfiles/wiki/Setup#oracle-sql-developer)
+
+
+### R and R Studio
+Follow the instruction from [Swirl](http://swirlstats.com/students.html).
+
+Install R from installer: it will work even without admin rights.
+Please install R Studio from zip file not the installer.
+
+Select `c:\opt` as base installation so that R and R Studio will be in folders like `C:\opt\R\R-3.1.3` and `C:\opt\R\RStudio-0.98.1091`.
 
 
 ## General Configs

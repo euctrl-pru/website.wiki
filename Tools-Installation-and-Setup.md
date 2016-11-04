@@ -100,6 +100,65 @@ Follow the instruction from [Swirl](http://swirlstats.com/students.html) or just
     latest frozen version compatible with the above version of R, i.e. `RTools33.exe`
   * Install it under `C:\opt\R\Rtools33` (select the option to update `PATH`)
 
+* ROracle
+  * Download Instant Client from Oracle [here](http://www.oracle.com/technetwork/topics/winx64soft-089540.html)
+    <br>(you need an account and have to agree on terms)
+    * Instant Client Package - Basic (12.1 x64 version)
+    * Instant Client Package - SDK (12.1 x64 version)
+  * Unzip under `C:\opt\oracle` so that it all will end up to sometheing like `C:\opt\oracle\instantclient_12_1`
+  * Set the environment variable `OCI_LIB64` to `C:\opt\oracle\instantclient_12_1`
+  * Add `C:\opt\oracle\instantclient_12_1` to `PATH`
+  * From within RStudio
+    * Check whether you development environment is ok:
+      ```shell
+      > system('g++ -v')
+      Using built-in specs.
+      COLLECT_GCC=C:\opt\R\Rtools33\GCC-46~1.3\bin\G__~1.EXE
+      COLLECT_LTO_WRAPPER=c:/opt/r/rtools33/gcc-46~1.3/bin/../libexec/gcc/i686-w64-mingw32/4.6.3/lto-wrapper.exe
+      Target: i686-w64-mingw32
+      Configured with: /data/gannet/ripley/Sources/mingw-test3/src/gcc/configure ....
+      Thread model: win32
+      gcc version 4.6.3 20111208 (prerelease) (GCC) 
+      ```
+
+      ```shell
+      > system('where make')
+      C:\opt\R\Rtools33\bin\make.exe
+      ```
+
+    * Install the `devtools` package:
+
+      ```shell
+      > install.packages("devtools")
+      > library(devtools)
+      > find_rtools()
+      [1] TRUE
+      ```
+
+    * Install the `ROracle` package:
+
+      ```shell
+      > install.packages("ROracle")
+      ```
+      and test it:
+
+      ```shell
+      > library(ROracle)
+      > drv <- dbDriver("Oracle")
+      > con <- dbConnect(drv, "prutest", "youknowthepassword", dbname="porape5")
+      > rs <- dbSendQuery(con, "select sysdate from dual")
+      > fetch(rs)
+                    SYSDATE
+      1 2016-11-04 12:58:25
+      ```
+
+      and disconnect at the end:
+
+      ```shell
+      > dbDisconnect(con)
+      ```
+
+
 ## General Configs
 
 * `git push` will push commits and tags at the same time:

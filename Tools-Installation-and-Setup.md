@@ -84,13 +84,21 @@ See [this page](https://github.com/euctrl-pru/dotfiles/wiki/Setup#oracle-sql-dev
 
 
 ### R and R Studio
-Follow the instruction from [Swirl](http://swirlstats.com/students.html).
+Follow the instruction from [Swirl](http://swirlstats.com/students.html) or just do the following:
 
-Install R from installer: it will work even without admin rights.
-Please install R Studio from zip file not the installer.
+* R
+  * Download the R **installer** from [here](https://cran.rstudio.com/bin/windows/base/) (MS Windows)
+    (it will work even without admin rights.)
+  * Install it under `c:\opt\R`, something like like `C:\opt\R\R-3.2.2`
 
-Select `c:\opt` as base installation so that R and R Studio will be in folders like `C:\opt\R\R-3.1.3` and `C:\opt\R\RStudio-0.98.1091`.
+* RStudio
+  * Download the RStudio **zip** file from [here](https://www.rstudio.com/products/rstudio/download/)
+  * Unzip it under `c:\opt\R`, so that it will end up to something like like `C:\opt\R\RStudio-1.0.44`
 
+* RTools (needed for installation of packages from source)
+  * Download the RTools from [here](https://cran.rstudio.com/bin/windows/Rtools/), take the
+    latest frozen version compatible with the above version of R, i.e. `RTools33.exe`
+  * Install it under `C:\opt\R\Rtools33` (select the option to update `PATH`)
 
 ## General Configs
 

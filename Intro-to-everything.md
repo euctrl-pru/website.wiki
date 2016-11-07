@@ -64,6 +64,7 @@ Here are other resource that could be of help:
 
   We, PRU, have a paper copy of the book, ask Enrico if interested.
 
+* Git and GitHub for R users: [Happy Git with R](http://happygitwithr.com/)
 
 RStudio Desktop is an integrated development environment that makes it easy to organise your R work.
 RStudio, the company, makes a huge contribution to the R ecosystem, see for example their

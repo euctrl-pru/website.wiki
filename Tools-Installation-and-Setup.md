@@ -100,6 +100,13 @@ Follow the instruction from [Swirl](http://swirlstats.com/students.html) or just
     latest frozen version compatible with the above version of R, i.e. `RTools33.exe`
   * Install it under `C:\opt\R\Rtools33` (select the option to update `PATH`)
 
+* Run RStudio and install the [tidyverse package](https://cran.r-project.org/web/packages/tidyverse/index.html) by typing the following in the console:
+
+  ```R
+  > install.packages("tidyverse")
+  ```
+
+
 * ROracle
   * Download Instant Client from Oracle [here](http://www.oracle.com/technetwork/topics/winx64soft-089540.html)
     <br>(you need an account and have to agree on terms)

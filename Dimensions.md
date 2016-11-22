@@ -24,3 +24,9 @@ In order to design for such depth and breadth we need to organize our analytical
   - ESRA08 (EXAMPLES)
   - ANSP (EXAMPLES)
   - Area for comparison w/ others (EXAMPLES)
+
+
+## References
+* Wikipedia, "[Dimension (Datawarehouse)][dim]"
+
+[dim]: <https://en.wikipedia.org/wiki/Dimension_(data_warehouse)> "Dimension - Datawarehouse"

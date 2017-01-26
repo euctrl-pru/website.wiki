@@ -35,11 +35,12 @@ Your team has decided to integrate a pull request (PR) in
    ```
 1. make sure everything compiles and works ok
 
-1. switch to `master` and merge the relevant branch:
+1. switch to `master` and merge (`--squash` is for compressing all commits in the branch into a single bundle) the relevant branch:
 
    ```shell
    (master) $ git checkout master
-   (master) $ git merge 201605-release-fixIT
+   (master) $ git merge --squash 201605-release-fixIT
+   (master) $ git commit -m "May 2016 Release"
    ```
 
 1. check which is the latest tag used for the relevant release, i.e. for 2016

@@ -115,6 +115,12 @@ Follow the instruction from [Swirl](http://swirlstats.com/students.html) or just
   * Unzip under `C:\opt\oracle` so that it all will end up to sometheing like `C:\opt\oracle\instantclient_12_1`
   * Set the environment variable `OCI_LIB64` to `C:\opt\oracle\instantclient_12_1`
   * Add `C:\opt\oracle\instantclient_12_1` to `PATH`
+  * edit `C:/opt/R/R-3.3.2/etc/$Arch/Makeconf` file appropriately to point to the corresponding
+    compiler for your machine's architecture (check with `wmic os get osarchitecture`, it should say
+    something like `64-bit` then `$Arch` above is `x64`) - this is new with the new toolchain we use with R >= 3.3.0:
+    ```shell
+    > BINPREF ?= c:/opt/R/Rtools33/mingw_64/bin/
+    ```
   * From within RStudio
     * Check whether you development environment is ok:
       ```shell

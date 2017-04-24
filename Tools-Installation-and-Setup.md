@@ -119,7 +119,7 @@ Follow the instruction from [Swirl](http://swirlstats.com/students.html) or just
     compiler for your machine's architecture (check with `wmic os get osarchitecture`, it should say
     something like `64-bit` then `$Arch` above is `x64`) - this is new with the new toolchain we use with R >= 3.3.0:
     ```shell
-    > BINPREF ?= c:/opt/R/Rtools/mingw_64/bin/
+    > BINPREF ?= c:/Rtools/mingw_64/bin/
     ```
   * From within RStudio
     * Check whether you development environment is ok:

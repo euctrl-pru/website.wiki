@@ -99,6 +99,12 @@ Follow the instruction from [Swirl](http://swirlstats.com/students.html) or just
   * Download the RTools from [here](https://cran.rstudio.com/bin/windows/Rtools/), take the
     latest frozen version compatible with the above version of R, i.e. `RTools33.exe`
   * Install it under `C:\Rtools` (select the option to update `PATH`, the one for the update of the registry will fail, please uncheck it or ignore the error at the end of the installation)
+  * in your HOME folder create a file, `.Renviron`, with your HTTP(s) proxy settings
+    
+    ``` r
+    HTTP_PROXY = "<usr>:<password>@pac.eurocontrol.int:9512"
+    HTTPS_PROXY = "<usr>:<password>@pac.eurocontrol.int:9512"
+    ```
 
 * Run RStudio and install the [tidyverse package](https://cran.r-project.org/web/packages/tidyverse/index.html) by typing the following in the console:
 

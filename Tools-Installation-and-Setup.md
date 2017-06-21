@@ -177,6 +177,8 @@ Follow the instruction from [Swirl](http://swirlstats.com/students.html) or just
       > dbDisconnect(con)
       ```
 
+* Tools for package creation:
+   * Ghostscript, qpdf and relevant ENV vars `R_GSCMD`, `R_QPDF`. See [this link](https://stat.ethz.ch/R-manual/R-devel/library/tools/html/compactPDF.html)
 
 ## General Configs
 

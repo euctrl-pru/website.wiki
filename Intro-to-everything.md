@@ -6,7 +6,7 @@
 
 [Introduction to HTML, CSS, Javascript and D3.js (and Visualization)](#introduction-to-html-css-javascript-and-d3js-and-visualization)
 
-[Introduction to Git and Github](#introduction-to-git-and-github)
+[Introduction to Git and Github, and Unix tools](#introduction-to-git-and-github-and-unix-tools)
 
 # Introduction to R and RStudio
 
@@ -200,6 +200,8 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
 * [Chart Builder](https://github.com/Quartz/Chartbuilder/)
 * [Use `<iframe>` responsively](http://blog.apps.npr.org/pym.js/)
 
-# Introduction to Git and Github
 
-* [slides](https://github.com/lisacharlotterost/talk-slides/blob/master/1608_GithubGuide/githubguide.pdf) from [@lisacrost](https://twitter.com/lisacrost)
+# Introduction to Git and Github, and Unix tools
+
+* [Github Tutorial](https://github.com/lisacharlotterost/talk-slides/blob/master/1608_GithubTutorial.pdf) from [@lisacrost](https://twitter.com/lisacrost)
+* [Unix Workbench](http://seankross.com/the-unix-workbench/)

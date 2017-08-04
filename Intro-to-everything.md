@@ -204,4 +204,4 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
 # Introduction to Git and Github, and Unix tools
 
 * [Github Tutorial](https://github.com/lisacharlotterost/talk-slides/blob/master/1608_GithubTutorial.pdf) from [@lisacrost](https://twitter.com/lisacrost)
-* [Unix Workbench](http://seankross.com/the-unix-workbench/)
+* [Unix Workbench](http://seankross.com/the-unix-workbench/) (got it from "[Footholds into Research Programming](http://seankross.com/2017/06/29/Footholds-into-Research-Programming.html)" and there see the very first link to the blog post "[Helping my students overcome command-line bullshittery](http://www.pgbovine.net/command-line-bullshittery.htm)")

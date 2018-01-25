@@ -1,16 +1,5 @@
 > [Wiki](Home) ▸ **Tools Installation and Setup**
 
-You need the following tools (instructions in the sections below):
-
-* [git](#git-on-windows).
-* [Jekyll](#jekyll-on-windows).
-* [SQLcl](#oracle-sqlcl)
-* [R and RStudio Desktop](#r-and-r-studio)
-* [general configs](#general-configs)
-
-
-## Installation ##
-
 ### Prerequisites: IMPORTANT
 
 On you Windows PC, set you proxy environment variables, `http_proxy` and `https_proxy`, up once and for all (well, until you will have to change your PC password):
@@ -24,6 +13,18 @@ On you Windows PC, set you proxy environment variables, `http_proxy` and `https_
    ```
 
    of course use as `id` you PC account id (without the Domain [i.e. `SKY`]), and as `password` you PC account password
+
+
+## Installation ##
+
+You need the following tools (instructions in the sections below):
+
+* [git](#git-on-windows).
+* [Jekyll](#jekyll-on-windows).
+* [SQLcl](#oracle-sqlcl)
+* [R and RStudio Desktop](#r-and-r-studio)
+* [general configs](#general-configs)
+
 
 
 ### [Git](http://git-scm.com/) on Windows

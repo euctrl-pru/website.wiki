@@ -2,18 +2,15 @@
 
 PRU website (source and deployment) is based on the following principles:
 
-* usefulness of version control (for own safety and collaboration)
+* version control: because it useful, for our own safety and for collaboration
 * use static generated site (do we really need any web server?)
 * use of open source
 
 We then decided to:
 
-* use [Jekyll](https://jekyllrb.com/) as static site generator.
-  (And make use of the vast amount of plugins that help to ease site production or
-  make a site nicer and/or more useful.
-  For example [jekyll-scholar](https://github.com/inukshuk/jekyll-scholar) for bibliography
-  or [jekyll-assets](https://github.com/jekyll/jekyll-assets) for assets management)
-* host on [github](github.com)
+* use a static site generator: initially [Jekyll](https://jekyllrb.com/),
+  soon [Hugo](https://gohugo.io/) via [blogdown](https://bookdown.org/yihui/blogdown/) R package.
+* host on [github](github.com) (or maybe on Netlify or on-site)
   - one repository for the source, https://github.com/euctrl-pru/website
   - one repository for the generated site, https://github.com/euctrl-pru/euctrl-pru.github.io
   - other repositories for things like common development environment settings, js libraries, ...
@@ -34,7 +31,6 @@ We then decided to:
 
 * Git is very flexible, see this [tutorial](http://gitolite.com/gcs.html).
 * GitHub tools are easy to use
-* GitHub does [something similar](https://github.com/blog/1939-how-github-uses-github-to-document-github)
 
 
 ## Drawbacks ##

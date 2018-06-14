@@ -7,6 +7,7 @@
 
 ### Workflows
 - [[Workflows]]
+- [[Blogdown workflow]]
 - [[Contributor Workflow]]
   - [[Workflow Initialization]]
   - [[Local Testing]]

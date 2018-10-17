@@ -104,7 +104,7 @@ Follow the instruction from [Swirl](http://swirlstats.com/students.html) or just
   * Install it under `c:\opt\R`, something like like `C:\opt\R\R-3.2.2`
 
 * RStudio
-  * Download the RStudio **zip** file from [here](https://www.rstudio.com/products/rstudio/download/)
+  * Download the RStudio Preview **zip** file from [here](https://www.rstudio.com/products/rstudio/download/preview/)
   * Unzip it under `c:\opt\R`, so that it will end up to something like like `C:\opt\R\RStudio-1.0.44`
 
 * RTools (needed for installation of packages from source)

@@ -3,7 +3,7 @@
 ### Setup
 - [[Rationale]]
 - [[Tools Installation and Setup]]
-- [[Tools Installation and Setup: WinX]]
+- [[Tools Installation and Setup on WinX]]
 - [[Intro to everything]]
 
 ### Workflows

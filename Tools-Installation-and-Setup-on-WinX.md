@@ -14,14 +14,16 @@ Set or append to them as follows:
      http://<user id>:<password>@pac.eurocontrol.int:9512
    ```
    Of course substitute `<user id>` with you PC account id (**without** the Domain [i.e. `SKY`]), and `<password>` with you PC login password
-
 * Set `OSDRIVE` to `C:`
 * Set `R_VERSION` to the version of R installed by IT, i.e. `R-3.5.1` (and change it whenever we will ask for an upgrade)
+* Set `R_LIBS_USER` to
+   - `%HOME%\Documents\R\win-library\3.5`  (eventually create the relevant folders)
+   - `C:Program Files\R\%R_VERSION%\library`
 * Append to `Path` (create it if it does not exist)
    - the result of `shortPathName("C:/Program Files/Rtools/bin")`, i.e. `C:\\PROGRA~1\\Rtools\\bin\\`
    - the result of `shortPathName("C:Program Files/Oracle\instantclient_12_1")
 * Set `OCI_LIB64` to the result of `shortPathName("C:/Program Files/Oracle/client")`, i.e. `C:\\PROGRA~1\\Oracle\\`
-
+* Set `BINPREF` to `C:\PROGRA~1\Rtools\mingw_64\bin\
 
 ## Pre-installed tools ##
 
@@ -31,6 +33,13 @@ IT Help Desk should have already pushed the following tools on your machine:
 * [R](https://www.r-project.org/) and [RStudio Desktop](https://www.rstudio.com/products/rstudio/)
 * [Oracle SDK](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html)
 
+### Checks
+
+* make sure Rtools is installed and can be found by R/RStudio, execute in the R (eventually installe `pkgbuild`):
+
+```
+pkgbuild::find_rtools()
+```
 
 ## ROracle
 In order to be able to access our Oracle databases from R, you need to install the `ROracle` package.

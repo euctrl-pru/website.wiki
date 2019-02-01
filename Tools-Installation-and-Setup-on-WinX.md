@@ -20,9 +20,8 @@ Set or append to them as follows:
    - `%HOME%\Documents\R\win-library\3.5`  (eventually create the relevant folders)
    - `C:Program Files\R\%R_VERSION%\library`
 * Append to `Path` (create it if it does not exist)
-   - the result of `shortPathName("C:/Program Files/Rtools/bin")`, i.e. `C:\\PROGRA~1\\Rtools\\bin\\`
-   - the result of `shortPathName("C:Program Files/Oracle\instantclient_12_1")
-* Set `OCI_LIB64` to the result of `shortPathName("C:/Program Files/Oracle/client")`, i.e. `C:\\PROGRA~1\\Oracle\\`
+   - the result of `shortPathName("C:/Program Files/Rtools/bin")` with one single `\`, i.e. `C:\PROGRA~1\Rtools\bin\`
+* Set `OCI_LIB64` to the result of `shortPathName("C:/Program Files/Oracle/instantclient_12_1")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
 * Set `BINPREF` to `C:\PROGRA~1\Rtools\mingw_64\bin\
 
 ## Pre-installed tools ##

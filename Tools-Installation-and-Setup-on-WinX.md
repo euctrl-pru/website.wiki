@@ -18,7 +18,7 @@ Set or append to them as follows:
 * Set `R_VERSION` to the version of R installed by IT, i.e. `R-3.5.1` (and change it whenever we will ask for an upgrade)
 * Set `R_LIBS_USER` to
    - `%HOME%\Documents\R\win-library\3.5`  (eventually create the relevant folders)
-   - `C:Program Files\R\%R_VERSION%\library`
+   - `C:\Program Files\R\%R_VERSION%\library`
 * Append to `Path` (create it if it does not exist)
    - the result of `shortPathName("C:/Program Files/Rtools/bin")` with one single `\`, i.e. `C:\PROGRA~1\Rtools\bin\`
    - `%OCI_LIB64%`

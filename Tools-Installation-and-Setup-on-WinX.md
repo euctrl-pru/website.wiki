@@ -39,7 +39,14 @@ IT Help Desk should have already pushed the following tools on your machine:
 * make sure Rtools is installed and can be found by R/RStudio, execute in the R (eventually installe `pkgbuild`):
 
 ```
-pkgbuild::find_rtools()
+> pkgbuild::find_rtools(debug =TRUE)
+Scanning R CMD config CC...
+cc_path: C:/PROGRA~1/Rtools/mingw_64/bin/gcc 
+install_path: C:/PROGRA~1/Rtools 
+VERSION.txt
+Rtools version 3.5.0.4 
+Found compatible gcc from R CMD config CC
+[1] TRUE
 ```
 
 ## ROracle
@@ -47,28 +54,23 @@ In order to be able to access our Oracle databases from R, you need to install t
 It needs source code compilation, and here are the steps to install it:
 
 * ROracle
-  * edit `C:/opt/R/R-3.3.2/etc/$Arch/Makeconf` file appropriately to point to the corresponding
-    compiler for your machine's architecture (check with `wmic os get osarchitecture`, it should say
-    something like `64-bit` then `$Arch` above is `x64`) - this is new with the new toolchain we use with R >= 3.3.0:
-    ```shell
-    > BINPREF ?= c:/Rtools/mingw_64/bin/
-    ```
+  * see BINPREF above.
   * From within RStudio
     * Check whether you development environment is ok:
       ```shell
-      > system('g++ -v')
-      Using built-in specs.
-      COLLECT_GCC=C:\opt\R\Rtools33\GCC-46~1.3\bin\G__~1.EXE
-      COLLECT_LTO_WRAPPER=c:/opt/r/rtools33/gcc-46~1.3/bin/../libexec/gcc/i686-w64-mingw32/4.6.3/lto-wrapper.exe
-      Target: i686-w64-mingw32
-      Configured with: /data/gannet/ripley/Sources/mingw-test3/src/gcc/configure ....
-      Thread model: win32
-      gcc version 4.6.3 20111208 (prerelease) (GCC) 
+> system('g++ -v')
+Using built-in specs.
+COLLECT_GCC=C:\PROGRA~1\Rtools\mingw_64\bin\G__~1.EXE
+COLLECT_LTO_WRAPPER=C:/PROGRA~1/Rtools/mingw_64/bin/../libexec/gcc/x86_64-w64-mingw32/4.9.3/lto-wrapper.exe
+Target: x86_64-w64-mingw32
+Configured with: ../../../src/gcc-4.9.3/configure --host=x86_64-w64-mingw32 --build=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --prefix=/mingw64 --with-sysroot=/home/Jeroen/mingw-gcc-4.9.3/x86_64-493-posix-seh-rt_v3-s/mingw64 --with-gxx-include-dir=/mingw64/x86_64-w64-mingw32/include/c++ --enable-static --disable-shared --disable-multilib --enable-languages=c,c++,fortran,lto --enable-libstdcxx-time=yes --enable-threads=posix --enable-libgomp --enable-libatomic --enable-lto --enable-graphite --enable-checking=release --enable-fully-dynamic-string --enable-version-specific-runtime-libs --disable-isl-version-check --disable-cloog-version-check --disable-libstdcxx-pch --disable-libstdcxx-debug --enable-bootstrap --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-gnu-as --with-gnu-ld --with-arch=nocona --with-tune=core2 --with-libiconv --with-system-zlib --with-gmp=/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static --with-mpfr=/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static --with-mpc=/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static --with-isl=/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static --with-cloog=/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static --enable-cloog-backend=isl --with-pkgversion='x86_64-posix-seh, Built by MinGW-W64 project' --with-bugurl=http://sourceforge.net/projects/mingw-w64 CFLAGS='-O2 -pipe -I/home/Jeroen/mingw-gcc-4.9.3/x86_64-493-posix-seh-rt_v3-s/mingw64/opt/include -I/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-zlib-static/include -I/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static/include' CXXFLAGS='-O2 -pipe -I/home/Jeroen/mingw-gcc-4.9.3/x86_64-493-posix-seh-rt_v3-s/mingw64/opt/include -I/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-zlib-static/include -I/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static/include' CPPFLAGS= LDFLAGS='-pipe -L/home/Jeroen/mingw-gcc-4.9.3/x86_64-493-posix-seh-rt_v3-s/mingw64/opt/lib -L/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-zlib-static/lib -L/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static/lib '
+Thread model: posix
+gcc version 4.9.3 (x86_64-posix-seh, Built by MinGW-W64 project) 
       ```
 
       ```shell
-      > system('where make')
-      C:\opt\R\Rtools33\bin\make.exe
+> system('where make')
+C:\Program Files\Rtools\bin\make.exe
       ```
 
     * Install the `devtools` package:

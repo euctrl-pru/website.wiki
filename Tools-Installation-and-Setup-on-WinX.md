@@ -23,7 +23,7 @@ Set or append to them as follows:
    - the result of `shortPathName("C:/Program Files/Rtools/bin")` with one single `\`, i.e. `C:\PROGRA~1\Rtools\bin\`
    - `%OCI_LIB64%`
 * Set `OCI_LIB64` to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
-* Set `BINPREF` to `C:\PROGRA~1\Rtools\mingw_64\bin\
+* Set `BINPREF` to `C:/PROGRA~1/Rtools/mingw_$(WIN)/bin/`
 
 ## Pre-installed tools ##
 

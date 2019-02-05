@@ -105,7 +105,12 @@ It needs source code compilation, and here are the steps to install it:
       > dbDisconnect(con)
       ```
 
+## Useful packages
+
+Install `tinytex` and create an RMarkdown document from one of the templates.
+Compile and test different outputs, i.e. HTML and PDF.
+
 ## Other packages
-If you develop an R package you need the following tools:
+If you develop an R package you need the following tools (to be checked with IT Service Desk):
    * Ghostscript, qpdf and relevant ENV vars `R_GSCMD`, `R_QPDF`. See [this link](https://stat.ethz.ch/R-manual/R-devel/library/tools/html/compactPDF.html)
 

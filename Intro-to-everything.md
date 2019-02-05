@@ -4,9 +4,10 @@
 
 [Introduction to R and RStudio](#introduction-to-r-and-rstudio)
 
+[Introduction to Git and Github, and Unix tools](#introduction-to-git-and-github-and-unix-tools)
+
 [Introduction to HTML, CSS, Javascript and D3.js (and Visualization)](#introduction-to-html-css-javascript-and-d3js-and-visualization)
 
-[Introduction to Git and Github, and Unix tools](#introduction-to-git-and-github-and-unix-tools)
 
 # Introduction to R and RStudio
 
@@ -29,42 +30,45 @@ the specialization...):
 
 Here are other resource that could be of help:
 
-* Tidy data (*tidyr*): see this (slightly outdated) [article](https://www.jstatsoft.org/article/view/v059i10/v59i10.pdf).
-
-  See also *Chapter 9 Data Transformation* in the second edition of "ggplot2 - Elegant Graphics for Data Analysis"
+* [R for Data Science](http://r4ds.had.co.nz/). It covers a lot of material previously scattered in different publications:
+   * Tidy data (*tidyr*): see this (slightly outdated) [article](https://www.jstatsoft.org/article/view/v059i10/v59i10.pdf).
+     
+     See also *Chapter 9 Data Transformation* in the second edition of "ggplot2 - Elegant Graphics for Data Analysis"
   (Hadley Wickham, the author, posted a pdf version of the book: use you search skills to have a look.)
-  [It looks like there is a [github repo of the book](https://github.com/hadley/ggplot2-book)]
+     [It looks like there is a [github repo of the book](https://github.com/hadley/ggplot2-book)]
 
-* Data manipulations (*dplyr*): The goal of dplyr is to provide verbs (functions) that help you solve the
+   * Data manipulations (*dplyr*): The goal of dplyr is to provide verbs (functions) that help you solve the
   most common 95% of data manipulation problems.
   
-  See also *Chapter 10 Data Analysis* in the second edition of "ggplot2 - Elegant Graphics for Data Analysis"
+     See also *Chapter 10 Data Analysis* in the second edition of "ggplot2 - Elegant Graphics for Data Analysis"
   (Hadley Wickham, the author, posted a pdf version of the book: use you search skills to have a look).
-  [It looks like there is a [github repo of the book](https://github.com/hadley/ggplot2-book)]
-  [Data Wrangling cheatsheet](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf) (PDF).
+     [It looks like there is a [github repo of the book](https://github.com/hadley/ggplot2-book)]
+     [Data Wrangling cheatsheet](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf) (PDF).
 
 * Create graphics that help you understand your data (*ggplot2*):
-  [ggplot2](https://cran.r-project.org/web/packages/ggplot2/vignettes/extending-ggplot2.html) is the R package
+   * [ggplot2](https://cran.r-project.org/web/packages/ggplot2/vignettes/extending-ggplot2.html) is the R package
   that you should have a look at.
-  
-  We, PRU, have a physical copy of the first edition of "ggplot2 - Elegant Graphics for Data Analysis",
+     
+      We, PRU, have a physical copy of the first edition of "ggplot2 - Elegant Graphics for Data Analysis",
   ask Enrico.
-  
-  The second edition contains two interesting chapters, *Chapter 9 Data Analysis* on tidy data
+      
+      The second edition contains two interesting chapters, *Chapter 9 Data Analysis* on tidy data
   via _tidyr_  and *Chapter 10 Data Transformation* on data wrangling via _dplyr_.
   
-  [Data Visualization Cheat Sheet](https://www.rstudio.com/wp-content/uploads/2015/12/ggplot2-cheatsheet-2.0.pdf)
+      [Data Visualization Cheat Sheet](https://www.rstudio.com/wp-content/uploads/2015/12/ggplot2-cheatsheet-2.0.pdf)
+    * [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/) and its companion [github repo](https://github.com/clauswilke/dataviz) where you can see how the plots are done in `ggplot2`
 
+* For report, documentation, articles, website production
+    * [R Markdown: The Definitive Guide](https://bookdown.org/yihui/rmarkdown/)
+    * [bookdown: Authoring Books and Technical Documents with R Markdown](https://bookdown.org/yihui/bookdown/)
+    * [blogdown: Creating Websites with R Markdown](https://bookdown.org/yihui/bookdown/)
 
-* [R for Data Science](http://r4ds.had.co.nz/): this is work in prohress and freely available.
+If you are interested in developing packages
 
 * [R Packages](http://r-pkgs.had.co.nz/): a book about how to most efficiently write and document R packages.
-
 * [Advanced R](http://adv-r.had.co.nz/): a book about the nitty gritty details of the R system.
 
   We, PRU, have a paper copy of the book, ask Enrico if interested.
-
-* Git and GitHub for R users: [Happy Git with R](http://happygitwithr.com/)
 
 RStudio Desktop is an integrated development environment that makes it easy to organise your R work.
 RStudio, the company, makes a huge contribution to the R ecosystem, see for example their
@@ -75,6 +79,20 @@ following people like [@hadleywickham](https://twitter.com/hadleywickham),
 [@drob](https://twitter.com/drob), [@lenkiefer](https://twitter.com/lenkiefer),
 [@rdpeng](https://twitter.com/rdpeng), [@JennyBryan](https://twitter.com/JennyBryan),
 [@xieyihui](https://twitter.com/xieyihui) and many others.
+
+
+
+# Introduction to Git and Github, and Unix tools
+
+Unix as an example of operating system where automation (via scripting) is the norm.
+* [Unix Workbench](http://seankross.com/the-unix-workbench/) (got it from "[Footholds into Research Programming](http://seankross.com/2017/06/29/Footholds-into-Research-Programming.html)" and there see the very first link to the blog post "[Helping my students overcome command-line bullshittery](http://www.pgbovine.net/command-line-bullshittery.htm)")
+* [Hacker Tools](https://hacker-tools.github.io/)
+
+Version control with `git` (and possible on [GitHub](https://github.com/))
+* [Github Tutorial](https://github.com/lisacharlotterost/talk-slides/blob/master/1608_GithubTutorial.pdf) from [@lisacrost](https://twitter.com/lisacrost)
+* [Happy Git and GitHub for the useR](https://happygitwithr.com/)
+
+
 
 
 
@@ -199,9 +217,3 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
   - [swoopy-drag](http://1wheel.github.io/swoopy-drag/)
 * [Chart Builder](https://github.com/Quartz/Chartbuilder/)
 * [Use `<iframe>` responsively](http://blog.apps.npr.org/pym.js/)
-
-
-# Introduction to Git and Github, and Unix tools
-
-* [Github Tutorial](https://github.com/lisacharlotterost/talk-slides/blob/master/1608_GithubTutorial.pdf) from [@lisacrost](https://twitter.com/lisacrost)
-* [Unix Workbench](http://seankross.com/the-unix-workbench/) (got it from "[Footholds into Research Programming](http://seankross.com/2017/06/29/Footholds-into-Research-Programming.html)" and there see the very first link to the blog post "[Helping my students overcome command-line bullshittery](http://www.pgbovine.net/command-line-bullshittery.htm)")

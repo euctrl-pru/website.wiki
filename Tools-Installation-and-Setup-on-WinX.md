@@ -26,13 +26,15 @@ Set or append to them as follows:
 * Set `OCI_LIB64` to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
 * Set `BINPREF` to `C:/PROGRA~1/Rtools/mingw_$(WIN)/bin/`
 
-## Pre-installed tools ##
+## Pre-installed tools and Configuration ##
 
 IT Help Desk should have already pushed the following tools on your machine:
 
 * [git](https://gitforwindows.org/)
 * [R](https://www.r-project.org/) and [RStudio Desktop](https://www.rstudio.com/products/rstudio/)
 * [Oracle SDK](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html)
+
+Also you should have the right AppBlocker configuration, i.e. no issues when running R packages installed on `%HOME%\Documents\R\win-library\3.5`. See tests from [Useful Packages](#useful-packages).
 
 ### Checks
 
@@ -107,8 +109,10 @@ It needs source code compilation, and here are the steps to install it:
 
 ## Useful packages
 
-Install `tinytex` and create an RMarkdown document from one of the templates.
-Compile and test different outputs, i.e. HTML and PDF.
+Install 
+* `tinytex`. In order to ttest it, create an RMarkdown document from one of the templates.
+   Compile and test different outputs, i.e. HTML and PDF.
+* `tidyverse`. Test it by running some of the code from the `dplyr` vignette.
 
 ## Other packages
 If you develop an R package you need the following tools (to be checked with IT Service Desk):

@@ -20,7 +20,7 @@ time-series analysis, classification, clustering, and others.
 
 The best way to start learning some basics and witness the potentials of R and its ecosystem is
 to subscribe to few of the Data Science Specialization classes on Coursera
-(you can still access then for free, but you can always propose to your manager to join
+(you can still access them for free, but you can always propose to your manager to join
 the specialization...):
 
 1. [The Data Scientist’s Toolbox](https://www.coursera.org/learn/data-scientists-tools)

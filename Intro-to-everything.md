@@ -4,7 +4,7 @@
 
 [Introduction to R and RStudio](#introduction-to-r-and-rstudio)
 
-[Introduction to Git and Github, and Unix tools](#introduction-to-git-and-github-and-unix-tools)
+[Introduction to Git and GitHub, and Unix tools](#introduction-to-git-and-github-and-unix-tools)
 
 [Introduction to HTML, CSS, Javascript and D3.js (and Visualization)](#introduction-to-html-css-javascript-and-d3js-and-visualization)
 
@@ -83,7 +83,7 @@ following people like [@hadleywickham](https://twitter.com/hadleywickham),
 
 
 
-# Introduction to Git and Github, and Unix tools
+# Introduction to Git and GitHub, and Unix tools
 
 Unix is an example of operating system where automation (via scripting) is the norm.
 * [Unix Workbench](http://seankross.com/the-unix-workbench/) (got it from "[Footholds into Research Programming](http://seankross.com/2017/06/29/Footholds-into-Research-Programming.html)" and there see the very first link to the blog post "[Helping my students overcome command-line bullshittery](http://www.pgbovine.net/command-line-bullshittery.htm)")

@@ -42,7 +42,8 @@ Here are other resource that could be of help:
   
      See also *Chapter 10 Data Analysis* in the second edition of "ggplot2 - Elegant Graphics for Data Analysis"
   (Hadley Wickham, the author, posted a pdf version of the book: use you search skills to have a look).
-     [It looks like there is a [github repo of the book](https://github.com/hadley/ggplot2-book)]
+     [It looks like there is a [github repo of the book](https://github.com/hadley/ggplot2-book)] 
+
      [Data Wrangling cheatsheet](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf) (PDF).
 
 * Create graphics that help you understand your data (*ggplot2*):

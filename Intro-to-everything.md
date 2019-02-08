@@ -85,7 +85,7 @@ following people like [@hadleywickham](https://twitter.com/hadleywickham),
 
 # Introduction to Git and Github, and Unix tools
 
-Unix as an example of operating system where automation (via scripting) is the norm.
+Unix is an example of operating system where automation (via scripting) is the norm.
 * [Unix Workbench](http://seankross.com/the-unix-workbench/) (got it from "[Footholds into Research Programming](http://seankross.com/2017/06/29/Footholds-into-Research-Programming.html)" and there see the very first link to the blog post "[Helping my students overcome command-line bullshittery](http://www.pgbovine.net/command-line-bullshittery.htm)")
 * [Hacker Tools](https://hacker-tools.github.io/)
 

@@ -62,7 +62,7 @@ Here are other resource that could be of help:
 * For report, documentation, articles, website production
     * [R Markdown: The Definitive Guide](https://bookdown.org/yihui/rmarkdown/)
     * [bookdown: Authoring Books and Technical Documents with R Markdown](https://bookdown.org/yihui/bookdown/)
-    * [blogdown: Creating Websites with R Markdown](https://bookdown.org/yihui/bookdown/)
+    * [blogdown: Creating Websites with R Markdown](https://bookdown.org/yihui/blogdown/)
 
 If you are interested in developing packages
 

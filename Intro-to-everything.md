@@ -204,7 +204,7 @@ Check [Eurocontrol's internal library](http://lnet.eurocontrol.int/Library/Catal
 * nice visualizations
   - [Budget Forecast article in NYT](http://www.nytimes.com/interactive/2010/02/02/us/politics/20100201-budget-porcupine-graphic.html?_r=0) and [implementation in Vega](https://vega.github.io/vega-editor/?mode=vega&spec=budget_forecasts)
   - [Free Trade Agreements](http://ftavis.com/#2014_Worldwide) (and [its design history](https://medium.com/@ahoiin/crafting-a-custom-mobile-friendly-data-visualization-cb91a3024064#.xf2i7hfj9))
-  - [The Russia left behind](http://www.nytimes.com/newsgraphics/2013/10/13/russia/). Nice use of scrolling.
+  - [The Russia left behind](http://www.nytimes.com/newsgraphics/2013/10/13/russia/index.html). Nice use of scrolling.
   - [Adam Pearce](http://roadtolarissa.com/)'s [stacked bump charts](http://roadtolarissa.com/stacked-bump/)
   - [Susie Lu's radial weather plot](https://bl.ocks.org/susielu/b6bdb82045c2aa8225f5), see also [interactive version](http://bl.ocks.org/emeeks/b57f4cc89dacd38fcdcd) from Elijah Meeks
 

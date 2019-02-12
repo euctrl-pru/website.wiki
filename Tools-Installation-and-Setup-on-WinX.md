@@ -1,5 +1,15 @@
 > [Wiki](Home) ▸ **Tools Installation and Setup**
 
+* [Prerequisites](#prerequisites)
+   - [Environment variables](#environment-variable)
+* [Pre-installed tools and Configuration](#pre-installed-tools-and-configuration)
+   - [Checks](#checks)
+* [ROracle](#roracle)
+* [Useful packages](#useful-packages)
+* [Other packages](#other-packages)
+* [Customization](#customization)
+
+
 ## Prerequisites
 
 ### Environment Variables
@@ -25,6 +35,7 @@ Set or append to them as follows:
    - the result of `shortPathName("C:/Program Files/Rtools/mingw_64/bin")` with one single `\`, i.e.  `C:/PROGRA~1/Rtools/mingw_64/bin`
 * Set `OCI_LIB64` to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
 * Set `BINPREF` to `C:/PROGRA~1/Rtools/mingw_$(WIN)/bin/`
+
 
 ## Pre-installed tools and Configuration ##
 
@@ -118,3 +129,23 @@ Install
 If you develop an R package you need the following tools (to be checked with IT Service Desk):
    * Ghostscript, qpdf and relevant ENV vars `R_GSCMD`, `R_QPDF`. See [this link](https://stat.ethz.ch/R-manual/R-devel/library/tools/html/compactPDF.html)
 
+## Customization
+
+Put the following in your `.Rprofile` (you can edit it via `usethis::edit_r_profile()`)
+```{r}
+.First <- function() {
+  options(
+    repos = c(CRAN = "https://cran.rstudio.com/"),
+    keep.source = TRUE,
+    keep.source.pkgs = TRUE,
+    browserNLdisabled = TRUE,
+    deparse.max.lines = 2,
+    devtools.install.args = "--no-multiarch",
+    # prompt
+    prompt = "> ",
+    # `continuee` prompt, a space is good for easy copy & paste
+    continue = " "
+    )
+}
+
+```

@@ -18,7 +18,7 @@ Find the panel where to [edit the environment variable](https://github.com/euctr
 Set or append to them as follows:
 
 * Set `HOME` to `C:\Users\<user id>`. Of course substitute `<user id>` with you PC account id (**without** the Domain [i.e. `SKY`])
-* Set `HTTP_PROXY` and `HTTPS_PROXY` (**Note**: `http://`) to
+* Set `http_proxy` and `https_proxy` (**Note**: `http://`) to
    
    ```txt
      http://<user id>:<password>@pac.eurocontrol.int:9512

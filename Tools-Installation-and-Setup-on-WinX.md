@@ -8,6 +8,7 @@
 * [Useful packages](#useful-packages)
 * [Other packages](#other-packages)
 * [Customization](#customization)
+* [NEST](#nest)
 
 
 ## Prerequisites
@@ -149,3 +150,10 @@ Put the following in your `.Rprofile` (you can edit it via `usethis::edit_r_prof
 }
 
 ```
+## NEST
+
+NEST has to be installed manually using your DDR2 account.
+
+* Log in to DDR2 on https://ext.eurocontrol.int/ddr/
+* Click on "Tools Download"
+* Download the latest NEST version (e.g. )

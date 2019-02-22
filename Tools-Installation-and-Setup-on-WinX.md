@@ -152,6 +152,8 @@ Put the following in your `.Rprofile` (you can edit it via `usethis::edit_r_prof
 ```
 ## NEST
 
+!!!WIP!!!
+
 NEST has to be installed manually using your DDR2 account.
 
 * Log in to DDR2 on https://ext.eurocontrol.int/ddr/

@@ -136,7 +136,7 @@ If you develop an R package you need the following tools (to be checked with IT 
 
 ### Installation from source
 
-When installing a package from source, it's possible that the installation fails when both 32 and 64-bit versions are intended to be installed. To overcome this add `type = "source", INSTALL_opts = "--no-multiarch"` (e.g. `install.packages("stars", type = "source", INSTALL_opts = "--no-multiarch")`.
+When installing a package from source, it's possible that the installation fails when both 32 and 64-bit versions are intended to be installed. To overcome this, add `type = "source", INSTALL_opts = "--no-multiarch"` (e.g. `install.packages("stars", type = "source", INSTALL_opts = "--no-multiarch")`.
 
 ## Customization
 

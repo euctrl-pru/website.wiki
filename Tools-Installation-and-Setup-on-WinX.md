@@ -119,16 +119,22 @@ It needs source code compilation, and here are the steps to install it:
       > dbDisconnect(con)
       ```
 
-## Useful packages
+## Packages
+
+### Useful packages
 
 Install 
-* `tinytex`. In order to ttest it, create an RMarkdown document from one of the templates.
+* `tinytex`. In order to test it, create an RMarkdown document from one of the templates.
    Compile and test different outputs, i.e. HTML and PDF.
 * `tidyverse`. Test it by running some of the code from the `dplyr` vignette.
 
-## Other packages
+### Other packages
 If you develop an R package you need the following tools (to be checked with IT Service Desk):
    * Ghostscript, qpdf and relevant ENV vars `R_GSCMD`, `R_QPDF`. See [this link](https://stat.ethz.ch/R-manual/R-devel/library/tools/html/compactPDF.html)
+
+### Installation from source
+
+When installing a package from source, it's possible that the installation fails when both 32 and 64-bit versions are intended to be installed. To overcome this add `type = "source", INSTALL_opts = "--no-multiarch"` (e.g. `install.packages("stars", type = "source", INSTALL_opts = "--no-multiarch")`.
 
 ## Customization
 
@@ -152,10 +158,9 @@ Put the following in your `.Rprofile` (you can edit it via `usethis::edit_r_prof
 ```
 ## NEST
 
-!!!WIP!!!
-
 NEST has to be installed manually using your DDR2 account.
 
 * Log in to DDR2 on https://ext.eurocontrol.int/ddr/
 * Click on "Tools Download"
-* Download the latest NEST version (e.g. )
+* Download the latest NEST version (e.g. Setup_NEST_1.6.0.exe)
+* The installation file should be approved by IT so no problems should occur.

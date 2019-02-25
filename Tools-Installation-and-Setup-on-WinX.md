@@ -5,8 +5,10 @@
 * [Pre-installed tools and Configuration](#pre-installed-tools-and-configuration)
    - [Checks](#checks)
 * [ROracle](#roracle)
-* [Useful packages](#useful-packages)
-* [Other packages](#other-packages)
+* [Packages](#packages)
+   - [Useful packages](#useful-packages)
+   - [Other packages](#other-packages)
+   - [Installation from source](#installation-from-source)
 * [Customization](#customization)
 * [NEST](#nest)
 

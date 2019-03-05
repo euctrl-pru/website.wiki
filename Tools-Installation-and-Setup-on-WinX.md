@@ -55,6 +55,7 @@ Also you should have the right AppBlocker configuration, i.e. no issues when run
 * make sure Rtools is installed and can be found by R/RStudio, execute in the R (eventually installe `pkgbuild`):
 
 ```
+> install.packages("pkgbuild")
 > pkgbuild::find_rtools(debug =TRUE)
 Scanning R CMD config CC...
 cc_path: C:/PROGRA~1/Rtools/mingw_64/bin/gcc 
@@ -92,7 +93,7 @@ It needs source code compilation, and here are the steps to install it:
     * Install the `devtools` package:
 
       ```shell
-      > install.packages("devtools")
+      > install.packages(c("devtools", "pkgbuild"))
       > library(devtools)
       > find_rtools()
       [1] TRUE

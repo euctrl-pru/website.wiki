@@ -136,7 +136,7 @@ Install
      ```
    - install TeX and Co.
      ```r
-     > install.packages('tinytex')
+     > tinytex::install_tinytex()
      ```
 * `tidyverse`. Test it by running some of the code from the `dplyr` vignette.
 

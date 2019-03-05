@@ -95,6 +95,7 @@ It needs source code compilation, and here are the steps to install it:
       ```shell
       > install.packages(c("devtools", "pkgbuild"))
       > library(devtools)
+      > library(pkgbuild)
       > find_rtools()
       [1] TRUE
       ```

@@ -177,7 +177,7 @@ Put the following in your `.Rprofile` (you can edit it via `usethis::edit_r_prof
 }
 ```
 
-You can also copy the files from the `[dotfiles](https://github.com/euctrl-pru/dotfiles)` repo in your HOME directory in order to customize your command line experience (they are just about few Unix aliases).
+You can also copy the files from the [`dotfiles`](https://github.com/euctrl-pru/dotfiles) repo in your HOME directory in order to customize your command line experience (they are just about few Unix aliases).
 
 
 ## NEST

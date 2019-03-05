@@ -130,6 +130,14 @@ It needs source code compilation, and here are the steps to install it:
 Install 
 * [`tinytex`](https://yihui.name/tinytex/). In order to test it, create an RMarkdown document from one of the templates.
    Compile and test different outputs, i.e. HTML and PDF.
+   - install the package
+     ```r
+     > install.packages('tinytex')
+     ```
+   - install TeX and Co.
+     ```r
+     > install.packages('tinytex')
+     ```
 * `tidyverse`. Test it by running some of the code from the `dplyr` vignette.
 
 ### Other packages

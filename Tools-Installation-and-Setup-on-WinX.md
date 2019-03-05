@@ -45,6 +45,15 @@ Set or append to them as follows:
 IT Help Desk should have already pushed the following tools on your machine:
 
 * [git](https://gitforwindows.org/)
+  If `Startup` --> `All Programs` --> `Git` --> `Git Bash` triggers a new window that closes immediately, then
+  - pin it to Startup
+  - Right-click / Properties the pinned `Git Bash` and change `Target:` from
+    
+    > "C:\Program Files\Git\git-bash.exe" --cd-to-home
+    
+    to 
+    
+    > "C:\Program Files\Git\bin\bash.exe" --cd-to-home --login -i
 * [R](https://www.r-project.org/) and [RStudio Desktop](https://www.rstudio.com/products/rstudio/)
 * [Oracle SDK](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html)
 

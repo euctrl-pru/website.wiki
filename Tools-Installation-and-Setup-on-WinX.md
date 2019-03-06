@@ -139,6 +139,12 @@ It needs source code compilation, and here are the steps to install it:
 Install 
 * [`tinytex`](https://yihui.name/tinytex/). In order to test it, create an RMarkdown document from one of the templates.
    Compile and test different outputs, i.e. HTML and PDF.
+   - create a new `temp` folder in the R library (`C:\Users\<user id>\Documents\R\win-library\3.5\temp`)
+   - create a new environment variable `TMPDIR`, set to `C:\Users\<user id>\Documents\R\win-library\3.5\temp`
+   - set the correct temp folder in R
+     ```r
+     > configure.vars="TMPDIR=C:/Users/<user id>/Documents/R/win-library/3.5/temp"
+     ```
    - install the package
      ```r
      > install.packages('tinytex')
